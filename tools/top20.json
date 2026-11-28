@@ -1,0 +1,616 @@
+{
+ "as_of": "2026-11-14",
+ "source": "DefiLlama https://api.llama.fi/protocols, fetched 2026-11-14T01:18:33.201Z",
+ "model": "radar-8f-v2-preview",
+ "model_text": "Implied FDV = TVL x M_cat x F_momentum x F_maturity x F_chain x F_scale x F_tge x F_b2b x F_infra",
+ "board_size": 150,
+ "rows": [
+  {
+   "slug": "veda",
+   "name": "Veda",
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Ink",
+    "Ethereum",
+    "Optimism",
+    "Monad",
+    "Plasma",
+    "Hyperliquid L1",
+    "Arbitrum",
+    "Base",
+    "Berachain",
+    "Sonic",
+    "Binance",
+    "BOB",
+    "Scroll"
+   ],
+   "tvl_usd": 1563415482,
+   "change_7d": -8.2898,
+   "listed_at": "2025-02-20",
+   "age_days": 632,
+   "implied_value_usd": 277428680,
+   "fdv_tvl": 0.1775,
+   "factors": {
+    "m_cat": 0.42,
+    "momentum": 0.856,
+    "maturity": 1.06,
+    "chain": 1.15,
+    "scale": 0.6616,
+    "tge": 0.85,
+    "b2b": 0.72,
+    "infra": 1.0
+   },
+   "tge_urgency": "LATE",
+   "rank": 1
+  },
+  {
+   "slug": "onre",
+   "name": "OnRe",
+   "category": "RWA",
+   "chains": [
+    "Solana"
+   ],
+   "tvl_usd": 308882355,
+   "change_7d": 0.1082,
+   "listed_at": "2025-07-14",
+   "age_days": 488,
+   "implied_value_usd": 162922554,
+   "fdv_tvl": 0.5275,
+   "factors": {
+    "m_cat": 0.32,
+    "momentum": 1.0019,
+    "maturity": 1.1149,
+    "chain": 1.02,
+    "scale": 0.8037,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "TGE WINDOW",
+   "rank": 2
+  },
+  {
+   "slug": "upshift",
+   "name": "Upshift",
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Ethereum",
+    "Stellar",
+    "Flare",
+    "Monad",
+    "Hyperliquid L1",
+    "Avalanche",
+    "Solana",
+    "Fluent",
+    "Base",
+    "Citrea",
+    "Sui",
+    "Plasma",
+    "Binance",
+    "Mezo",
+    "Ink"
+   ],
+   "tvl_usd": 499083733,
+   "change_7d": 8.3117,
+   "listed_at": "2024-12-04",
+   "age_days": 710,
+   "implied_value_usd": 131432744,
+   "fdv_tvl": 0.2633,
+   "factors": {
+    "m_cat": 0.42,
+    "momentum": 1.1443,
+    "maturity": 1.0261,
+    "chain": 1.15,
+    "scale": 0.7587,
+    "tge": 0.85,
+    "b2b": 0.72,
+    "infra": 1.0
+   },
+   "tge_urgency": "LATE",
+   "rank": 3
+  },
+  {
+   "slug": "opentrade",
+   "name": "OpenTrade",
+   "category": "RWA",
+   "chains": [
+    "Avalanche",
+    "Ethereum",
+    "Plume Mainnet"
+   ],
+   "tvl_usd": 241501527,
+   "change_7d": -1.642,
+   "listed_at": "2024-12-06",
+   "age_days": 708,
+   "implied_value_usd": 120503372,
+   "fdv_tvl": 0.499,
+   "factors": {
+    "m_cat": 0.32,
+    "momentum": 0.9705,
+    "maturity": 1.027,
+    "chain": 1.05,
+    "scale": 0.8278,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "LATE",
+   "rank": 4
+  },
+  {
+   "slug": "r25",
+   "name": "R25",
+   "category": "RWA",
+   "chains": [
+    "Pharos",
+    "Sui"
+   ],
+   "tvl_usd": 198206607,
+   "change_7d": 0.2987,
+   "listed_at": "2026-04-29",
+   "age_days": 199,
+   "implied_value_usd": 117483976,
+   "fdv_tvl": 0.5927,
+   "factors": {
+    "m_cat": 0.32,
+    "momentum": 1.0054,
+    "maturity": 1.15,
+    "chain": 1.05,
+    "scale": 0.8477,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "TGE WINDOW",
+   "rank": 5
+  },
+  {
+   "slug": "symbiotic",
+   "name": "Symbiotic",
+   "category": "Collateral Markets",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 253923299,
+   "change_7d": -12.0318,
+   "listed_at": "2024-06-11",
+   "age_days": 886,
+   "implied_value_usd": 110559718,
+   "fdv_tvl": 0.4354,
+   "factors": {
+    "m_cat": 0.38,
+    "momentum": 0.7987,
+    "maturity": 0.9496,
+    "chain": 1.02,
+    "scale": 0.8228,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "LATE",
+   "rank": 6
+  },
+  {
+   "slug": "plume-vaults",
+   "name": "Plume Vaults",
+   "category": "RWA",
+   "chains": [
+    "Ethereum",
+    "Plume Mainnet",
+    "Solana",
+    "Binance",
+    "Avalanche"
+   ],
+   "tvl_usd": 211537977,
+   "change_7d": -3.081,
+   "listed_at": "2024-10-26",
+   "age_days": 749,
+   "implied_value_usd": 107480626,
+   "fdv_tvl": 0.5081,
+   "factors": {
+    "m_cat": 0.32,
+    "momentum": 0.9448,
+    "maturity": 1.0091,
+    "chain": 1.1,
+    "scale": 0.8411,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "LATE",
+   "rank": 7
+  },
+  {
+   "slug": "curvance",
+   "name": "Curvance",
+   "category": "Lending",
+   "chains": [
+    "Monad"
+   ],
+   "tvl_usd": 136345059,
+   "change_7d": 0.6775,
+   "listed_at": "2025-11-27",
+   "age_days": 352,
+   "implied_value_usd": 98169391,
+   "fdv_tvl": 0.72,
+   "factors": {
+    "m_cat": 0.38,
+    "momentum": 1.0122,
+    "maturity": 1.15,
+    "chain": 1.02,
+    "scale": 0.8866,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "TGE WINDOW",
+   "rank": 8
+  },
+  {
+   "slug": "steakhouse-financial",
+   "name": "Steakhouse Financial",
+   "category": "Risk Curators",
+   "chains": [
+    "Base",
+    "Ethereum",
+    "Robinhood Chain",
+    "Arbitrum",
+    "Solana",
+    "Monad",
+    "Arc",
+    "Katana",
+    "Polygon",
+    "Unichain",
+    "Corn"
+   ],
+   "tvl_usd": 2753981495,
+   "change_7d": -2.1935,
+   "listed_at": "2025-05-20",
+   "age_days": 543,
+   "implied_value_usd": 93721906,
+   "fdv_tvl": 0.034,
+   "factors": {
+    "m_cat": 0.42,
+    "momentum": 0.9606,
+    "maturity": 1.0987,
+    "chain": 1.15,
+    "scale": 0.6181,
+    "tge": 0.6,
+    "b2b": 0.18,
+    "infra": 1.0
+   },
+   "tge_urgency": "LATE",
+   "rank": 9
+  },
+  {
+   "slug": "tori-finance",
+   "name": "Tori Finance",
+   "category": "Basis Trading",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 77392441,
+   "change_7d": 4.6366,
+   "listed_at": "2026-06-24",
+   "age_days": 143,
+   "implied_value_usd": 75534964,
+   "fdv_tvl": 0.976,
+   "factors": {
+    "m_cat": 0.45,
+    "momentum": 1.0825,
+    "maturity": 1.15,
+    "chain": 1.02,
+    "scale": 0.9489,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "TGE WINDOW",
+   "rank": 10
+  },
+  {
+   "slug": "tydro",
+   "name": "Tydro",
+   "category": "Lending",
+   "chains": [
+    "Ink"
+   ],
+   "tvl_usd": 111314194,
+   "change_7d": -4.8885,
+   "listed_at": "2025-10-16",
+   "age_days": 394,
+   "implied_value_usd": 72107142,
+   "fdv_tvl": 0.6478,
+   "factors": {
+    "m_cat": 0.38,
+    "momentum": 0.9131,
+    "maturity": 1.1417,
+    "chain": 1.0,
+    "scale": 0.9084,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "TGE WINDOW",
+   "rank": 11
+  },
+  {
+   "slug": "axis",
+   "name": "Axis",
+   "category": "Basis Trading",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 70145354,
+   "change_7d": 2.3316,
+   "listed_at": "2026-08-20",
+   "age_days": 86,
+   "implied_value_usd": 66285367,
+   "fdv_tvl": 0.945,
+   "factors": {
+    "m_cat": 0.45,
+    "momentum": 1.0418,
+    "maturity": 1.1433,
+    "chain": 1.02,
+    "scale": 0.9602,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "EARLY",
+   "rank": 12
+  },
+  {
+   "slug": "valos",
+   "name": "Valos",
+   "category": "RWA",
+   "chains": [
+    "Monad"
+   ],
+   "tvl_usd": 106328133,
+   "change_7d": 0.1453,
+   "listed_at": "2026-07-24",
+   "age_days": 113,
+   "implied_value_usd": 65793298,
+   "fdv_tvl": 0.6188,
+   "factors": {
+    "m_cat": 0.32,
+    "momentum": 1.0026,
+    "maturity": 1.15,
+    "chain": 1.02,
+    "scale": 0.9134,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "TGE WINDOW",
+   "rank": 13
+  },
+  {
+   "slug": "gauntlet",
+   "name": "Gauntlet",
+   "category": "Risk Curators",
+   "chains": [
+    "Base",
+    "Binance",
+    "Ethereum",
+    "Arbitrum",
+    "Stable",
+    "Morph",
+    "Solana",
+    "Hyperliquid L1",
+    "Polygon",
+    "Optimism",
+    "Unichain",
+    "Katana",
+    "Arc",
+    "Tempo"
+   ],
+   "tvl_usd": 1577685462,
+   "change_7d": 5.645,
+   "listed_at": "2025-05-20",
+   "age_days": 543,
+   "implied_value_usd": 65726851,
+   "fdv_tvl": 0.0417,
+   "factors": {
+    "m_cat": 0.42,
+    "momentum": 1.0999,
+    "maturity": 1.0987,
+    "chain": 1.15,
+    "scale": 0.6609,
+    "tge": 0.6,
+    "b2b": 0.18,
+    "infra": 1.0
+   },
+   "tge_urgency": "LATE",
+   "rank": 14
+  },
+  {
+   "slug": "ember",
+   "name": "Ember",
+   "category": "RWA",
+   "chains": [
+    "Ethereum",
+    "Sui",
+    "Base",
+    "Pharos",
+    "Monad",
+    "Arbitrum"
+   ],
+   "tvl_usd": 90012351,
+   "change_7d": -5.9593,
+   "listed_at": "2025-09-17",
+   "age_days": 423,
+   "implied_value_usd": 54876152,
+   "fdv_tvl": 0.6097,
+   "factors": {
+    "m_cat": 0.32,
+    "momentum": 0.8947,
+    "maturity": 1.1334,
+    "chain": 1.12,
+    "scale": 0.9319,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "TGE WINDOW",
+   "rank": 15
+  },
+  {
+   "slug": "lagoon",
+   "name": "Lagoon",
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Ethereum",
+    "Arbitrum",
+    "Base",
+    "Binance",
+    "Avalanche",
+    "Plasma",
+    "Hyperliquid L1",
+    "TAC",
+    "Hemi",
+    "Linea",
+    "Rayls",
+    "Monad",
+    "Robinhood Chain",
+    "Optimism",
+    "Katana",
+    "Sonic",
+    "Mantle",
+    "Arc",
+    "Berachain",
+    "Flare",
+    "Polygon",
+    "Unichain",
+    "World Chain"
+   ],
+   "tvl_usd": 151263522,
+   "change_7d": -3.2955,
+   "listed_at": "2024-12-23",
+   "age_days": 691,
+   "implied_value_usd": 38107244,
+   "fdv_tvl": 0.2519,
+   "factors": {
+    "m_cat": 0.42,
+    "momentum": 0.941,
+    "maturity": 1.0343,
+    "chain": 1.15,
+    "scale": 0.8756,
+    "tge": 0.85,
+    "b2b": 0.72,
+    "infra": 1.0
+   },
+   "tge_urgency": "LATE",
+   "rank": 16
+  },
+  {
+   "slug": "lofty",
+   "name": "Lofty",
+   "category": "RWA",
+   "chains": [
+    "Algorand"
+   ],
+   "tvl_usd": 101135900,
+   "change_7d": 0.025,
+   "listed_at": "2022-08-04",
+   "age_days": 1563,
+   "implied_value_usd": 36418318,
+   "fdv_tvl": 0.3601,
+   "factors": {
+    "m_cat": 0.32,
+    "momentum": 1.0004,
+    "maturity": 0.85,
+    "chain": 1.0,
+    "scale": 0.9189,
+    "tge": 0.8,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "LATE",
+   "rank": 17
+  },
+  {
+   "slug": "usdd",
+   "name": "USDD",
+   "category": "CDP",
+   "chains": [
+    "Tron",
+    "Ethereum",
+    "Binance"
+   ],
+   "tvl_usd": 1055793606,
+   "change_7d": -2.8062,
+   "listed_at": "2025-03-13",
+   "age_days": 611,
+   "implied_value_usd": 35595654,
+   "fdv_tvl": 0.0337,
+   "factors": {
+    "m_cat": 0.38,
+    "momentum": 0.9497,
+    "maturity": 1.0691,
+    "chain": 1.05,
+    "scale": 0.6935,
+    "tge": 0.12,
+    "b2b": 1.0,
+    "infra": 1.0
+   },
+   "tge_urgency": "LATE",
+   "rank": 18
+  },
+  {
+   "slug": "current",
+   "name": "Current",
+   "category": "Lending",
+   "chains": [
+    "Sui"
+   ],
+   "tvl_usd": 49631964,
+   "change_7d": -7.8161,
+   "listed_at": "2026-03-31",
+   "age_days": 228,
+   "implied_value_usd": 34394535,
+   "fdv_tvl": 0.693,
+   "factors": {
+    "m_cat": 0.38,
+    "momentum": 0.8637,
+    "maturity": 1.15,
+    "chain": 1.02,
+    "scale": 1.0,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "TGE WINDOW",
+   "rank": 19
+  },
+  {
+   "slug": "b14g",
+   "name": "b14g",
+   "category": "Restaking",
+   "chains": [
+    "Bitcoin",
+    "CORE",
+    "Babylon Genesis"
+   ],
+   "tvl_usd": 173941404,
+   "change_7d": -28.5327,
+   "listed_at": "2024-12-20",
+   "age_days": 694,
+   "implied_value_usd": 32700326,
+   "fdv_tvl": 0.188,
+   "factors": {
+    "m_cat": 0.18,
+    "momentum": 0.6333,
+    "maturity": 1.033,
+    "chain": 1.03,
+    "scale": 0.861,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "LATE",
+   "rank": 20
+  }
+ ]
+}

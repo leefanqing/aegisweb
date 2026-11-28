@@ -1,0 +1,135 @@
+{
+  "base_url": null,
+  "sites": {
+    "A": [
+      {
+        "num": 1,
+        "title": "Publish network + manifest",
+        "pass": true,
+        "evidence": "manifest valid=True; network valid=True, 5 agents (veripulse_front, scout_agent, verifier_agent, quant_agent, specguard_agent); hocon=./veripulse_evidence_hub.network.json"
+      },
+      {
+        "num": 2,
+        "title": "Run with default router + BYOK path",
+        "pass": true,
+        "evidence": "default router Otari https://api.otari.ai/api/v1, model alibaba/qwen3.8-flash, mock=false; BYOK panel present (Otari + Gemini BYOK); runtime loaded. Live Gemini BYOK branch verified once in M2 (tools/live-inference-test.json); demo loop runs without a key."
+      },
+      {
+        "num": 3,
+        "title": "Internal agent + grounded site action",
+        "pass": true,
+        "evidence": "front delegates to scout_agent, verifier_agent, quant_agent, specguard_agent, website_send_evidence_package; site actions search_sources, verify_claim, price_model, check_compliance, send_evidence_package; demo loop via Node: 2 source(s), verdict=duplicate, model present, 7 compliance checks listed."
+      },
+      {
+        "num": 4,
+        "title": "Load exact peer network after approval",
+        "pass": true,
+        "evidence": "peer manifest lists exact network alpharadar_defi_mesh: True; links.json binds http://localhost:8081/alpharadar_defi_mesh: True; front agent references peer URL: True; consent checkbox gates the peer call in the page."
+      },
+      {
+        "num": 5,
+        "title": "Peer never gets the key; cannot change router",
+        "pass": true,
+        "evidence": "peer request payload keys: request, public_claim_text (no key/router/model); runtime buildPeerRequest() is the only peer payload builder; peer router metadata is never applied."
+      },
+      {
+        "num": 6,
+        "title": "Private context absent at peer unless allowed",
+        "pass": true,
+        "evidence": "deny_by_default=True; allowed_fields=['public_claim_text']"
+      },
+      {
+        "num": 7,
+        "title": "Fail closed: invalid / cycle / over-budget / denied origin",
+        "pass": true,
+        "evidence": "invalid network rejected=True; cycle detected=True; over-budget stopped=True; denied origin blocked=True; peer_policy.mode=closed."
+      }
+    ],
+    "B": [
+      {
+        "num": 1,
+        "title": "Publish network + manifest",
+        "pass": true,
+        "evidence": "manifest valid=True; network valid=True, 5 agents (alpharadar_front, scout_agent, verifier_agent, quant_agent, specguard_agent); hocon=./alpharadar_defi_mesh.network.json"
+      },
+      {
+        "num": 2,
+        "title": "Run with default router + BYOK path",
+        "pass": true,
+        "evidence": "default router Otari https://api.otari.ai/api/v1, model alibaba/qwen3.8-flash, mock=false; BYOK panel present (Otari + Gemini BYOK); runtime loaded. Live Gemini BYOK branch verified once in M2 (tools/live-inference-test.json); demo loop runs without a key."
+      },
+      {
+        "num": 3,
+        "title": "Internal agent + grounded site action",
+        "pass": true,
+        "evidence": "front delegates to scout_agent, verifier_agent, quant_agent, specguard_agent, website_receive_evidence_package; site actions search_sources, verify_claim, price_model, check_compliance, receive_evidence_package, recalculate_valuation; demo loop via Node: 2 source(s), verdict=confirmed, model present, 7 compliance checks listed."
+      },
+      {
+        "num": 4,
+        "title": "Load exact peer network after approval",
+        "pass": true,
+        "evidence": "peer manifest lists exact network veripulse_evidence_hub: True; links.json binds http://localhost:8080/veripulse_evidence_hub: True; front agent references peer URL: True; consent checkbox gates the peer call in the page."
+      },
+      {
+        "num": 5,
+        "title": "Peer never gets the key; cannot change router",
+        "pass": true,
+        "evidence": "peer request payload keys: request, public_claim_text (no key/router/model); runtime buildPeerRequest() is the only peer payload builder; peer router metadata is never applied."
+      },
+      {
+        "num": 6,
+        "title": "Private context absent at peer unless allowed",
+        "pass": true,
+        "evidence": "deny_by_default=True; allowed_fields=['public_claim_text']"
+      },
+      {
+        "num": 7,
+        "title": "Fail closed: invalid / cycle / over-budget / denied origin",
+        "pass": true,
+        "evidence": "invalid network rejected=True; cycle detected=True; over-budget stopped=True; denied origin blocked=True; peer_policy.mode=closed."
+      }
+    ]
+  },
+  "m2": [
+    {
+      "num": "M2.1",
+      "title": "Site A: 12 real Delphi cases (2 judged / 10 queued)",
+      "pass": true,
+      "evidence": "12 cases, judged=2, queued=10; every case has a submission ID, note and >=1 source link."
+    },
+    {
+      "num": "M2.2",
+      "title": "Site B: Top 20 + 8-factor recompute 20/20 + 6-step playbooks",
+      "pass": true,
+      "evidence": "20 rows, model radar-8f-v2-preview; JS recompute matches published implied FDV on 20/20; every row has 6 playbook steps and a subsector."
+    },
+    {
+      "num": "M2.3",
+      "title": "Signed evidence package: seal, tamper-reject, receive + recalc",
+      "pass": true,
+      "evidence": "Site A seal verified=True; tampered package rejected=True; Site B received and recalculated Veda: TGE 0.85 -> 0.9, implied FDV $277428680 -> $293748015."
+    },
+    {
+      "num": "M2.4",
+      "title": "Headless Chromium: 4 screenshots at 1440x900",
+      "pass": true,
+      "evidence": "4 PNG(s): 1-veripulse-streaming-demo.png, 2-veripulse-pnog-demo.png, 3-alpharadar-board-dossier.png, 4-alpharadar-evidence-received.png; all 1440x900: True."
+    },
+    {
+      "num": "M2.5",
+      "title": "Public HTTPS + CORS deploy pack present",
+      "pass": true,
+      "evidence": "deploy/ contains: Caddyfile, nginx.conf, README.md (present: True)."
+    },
+    {
+      "num": "M2.6",
+      "title": "Live BYOK inference tested once, key cleared",
+      "pass": true,
+      "evidence": "tools/live-inference-test.json records one successful live call with the key cleared afterwards."
+    }
+  ],
+  "secrets": {
+    "pass": true,
+    "hits": []
+  }
+}

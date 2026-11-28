@@ -1,0 +1,91 @@
+{
+  "actions": {
+    "agentTools": [
+      "search_sources",
+      "verify_claim",
+      "price_model",
+      "check_compliance",
+      "send_evidence_package"
+    ],
+    "bridge": "./bridge/action-bridge.html",
+    "module": "./site-actions.js",
+    "version": 1
+  },
+  "agent_mcp": {
+    "available": false,
+    "front_man": "veripulse_front",
+    "network": "veripulse_evidence_hub",
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "allowed_peers": [
+    "http://localhost:8080",
+    "http://localhost:8081",
+    "https://leefanqing.github.io"
+  ],
+  "brand": "VeriPulse Evidence Hub",
+  "deployment": {
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "mode": "static",
+    "public_mcp_facade": false,
+    "self_contained_runtime": true
+  },
+  "linking": {
+    "exports": [
+      {
+        "aliases": [
+          "veripulse_evidence_hub",
+          "veripulse_front",
+          "veripulse"
+        ],
+        "front_man": "veripulse_front",
+        "network": "veripulse_evidence_hub",
+        "url": "veripulse_evidence_hub"
+      }
+    ],
+    "imports": [
+      {
+        "front_man": "alpharadar_front",
+        "network": "alpharadar_defi_mesh",
+        "url": "https://leefanqing.github.io/aegisweb/alpharadar/alpharadar_defi_mesh"
+      }
+    ],
+    "link_updates": {
+      "mode": "browser-local"
+    },
+    "protocol": "nsdeploy-link/v1"
+  },
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "byok_router": "https://api.otari.ai/api/v1",
+    "mock": false
+  },
+  "networks": [
+    {
+      "description": "Verify a prediction-market or news claim against first-hand evidence: 12 real DoraHacks Delphi evidence cases (2 judged/duplicate, 10 queued), sealed as signed evidence packages for the AlphaRadar peer. No betting, no wagering.",
+      "front_man": "veripulse_front",
+      "hocon": "./veripulse_evidence_hub.network.json",
+      "name": "veripulse_evidence_hub",
+      "sample_queries": [
+        "Verify the Valencia Marathon evidence case against its first-hand sources.",
+        "Which of the 12 Delphi cases were judged duplicate, and why?",
+        "Seal the PNOG evidence as a signed package and send it to AlphaRadar, linked to Veda."
+      ],
+      "tags": [
+        "agentified-website",
+        "aegisweb",
+        "evidence-verification"
+      ]
+    }
+  ],
+  "peer_policy": {
+    "deny_origins": [],
+    "mode": "closed",
+    "note": "Calls only the partner site in allowed_peers, after the visitor agrees on a consent card. No betting-side market is ever contacted."
+  },
+  "theme": {
+    "primary": "#0b3d5c"
+  }
+}

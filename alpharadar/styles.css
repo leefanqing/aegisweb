@@ -1,0 +1,27 @@
+body { font-family: system-ui, -apple-system, sans-serif; margin: 0; color: #1a1a1a; background: #f7f5f0; }
+header { background: #5c2b0b; color: #fff; padding: 16px 24px; }
+header h1 { margin: 0; font-size: 1.4rem; }
+header p { margin: 4px 0 0; opacity: .85; }
+main { max-width: 860px; margin: 0 auto; padding: 20px; }
+section { background: #fff; border: 1px solid #ddd; border-radius: 8px; padding: 16px; margin-bottom: 16px; }
+button { background: #5c2b0b; color: #fff; border: none; border-radius: 6px; padding: 8px 14px; cursor: pointer; margin-right: 8px; }
+button.secondary { background: #666; }
+.muted { color: #666; font-size: .9rem; }
+.check { border-left: 4px solid #999; padding: 8px 10px; margin: 8px 0; background: #fafafa; }
+.check.pass { border-color: #1a7f37; }
+.check.fail { border-color: #c00; }
+.badge { font-weight: 700; }
+.pass .badge { color: #1a7f37; }
+.fail .badge { color: #c00; }
+.trace-line { padding: 6px 0; border-bottom: 1px solid #eee; }
+code { background: #f0f0f0; padding: 1px 4px; border-radius: 3px; }
+label { display: block; margin: 8px 0 4px; font-weight: 600; }
+input, select { width: 100%; padding: 8px; box-sizing: border-box; }
+table { border-collapse: collapse; width: 100%; font-size: .88rem; }
+th, td { border-bottom: 1px solid #e5e5e5; padding: 6px 8px; text-align: left; }
+th { background: #f0f0f0; }
+tbody tr[data-slug] { cursor: pointer; }
+tbody tr[data-slug]:hover { background: #f6f9fb; }
+pre { background: #f6f6f6; border: 1px solid #e5e5e5; border-radius: 6px; padding: 10px; overflow: auto; font-size: .8rem; }
+.cursor { color: #5c2b0b; animation: blink 0.8s steps(1) infinite; }
+@keyframes blink { 50% { opacity: 0; } }

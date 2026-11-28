@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AlphaRadar DeFi Mesh — AegisWeb</title>
+<link rel="stylesheet" href="styles.css">
+<script src="js/aegis-runtime.js"></script>
+<script src="js/model-8f.js"></script>
+<script src="js/evidence-package.js"></script>
+<script src="site-actions.js"></script>
+<script src="js/spec-inspector.js"></script>
+<script src="js/app.js"></script>
+</head>
+<body>
+<header>
+<h1>AlphaRadar DeFi Mesh</h1>
+<p>AegisWeb Site B — Top 20 pre-token DeFi protocols by implied FDV (eight-factor model, snapshot 2026-11-14), with 6-step playbooks. Receives signed evidence packages from VeriPulse and recalculates TGE probability + implied FDV live. No betting, no wagering. Not investment advice.</p>
+</header>
+<main>
+<section>
+<h2>Top 20 pre-token protocols</h2>
+<div id="board"><p class="muted">Loading the board…</p></div>
+</section>
+<section>
+<h2>Evidence received from VeriPulse</h2>
+<div id="evidence-result"><p class="muted">No evidence package received in this visit. From VeriPulse, seal a package and open it here — AlphaRadar verifies the SHA-256 seal and recalculates the linked protocol before/after.</p></div>
+</section>
+<section>
+<h2>Protocol dossier</h2>
+<div id="dossier"><p class="muted">Click a row in the board above to open its dossier (8 factors + 6-step playbook + recalculation).</p></div>
+</section>
+<section>
+<h2>Demo loop (no key needed)</h2>
+<p>Runs front → Scout → Verifier → Quant → SpecGuard over the selected protocol, streaming each step. Quant recomputes the eight-factor valuation live and compares it with the published value.</p>
+<p>
+<label for="protocol-select">Protocol</label>
+<select id="protocol-select"></select>
+</p>
+<p><label><input type="checkbox" id="peer-consent"> Approve peer call to VeriPulse (http://localhost:8080) — required before any cross-site contact (§6.4)</label></p>
+<p>
+<button id="run-demo">Run demo loop</button>
+<button id="run-stream">▶ Streaming demo (no key)</button>
+<button id="ask-live" class="secondary">Ask with live model (BYOK key required)</button>
+</p>
+<div id="trace"><p class="muted">Trace appears here.</p></div>
+</section>
+<section id="byok-panel">
+<h2>⚙ AI model settings (BYOK)</h2>
+<p class="muted">Default router: Mozilla Otari, https://api.otari.ai/api/v1, model alibaba/qwen3.8-flash. Your key is stored only in this browser (this origin) and is sent only to the router you select — never to a peer site.</p>
+<label for="byok-provider">Provider</label>
+<select id="byok-provider">
+<option value="otari">Mozilla Otari (default)</option>
+<option value="otari-eu">Mozilla Otari (EU)</option>
+<option value="gemini-byok">Gemini BYOK (Google AI Studio)</option>
+</select>
+<label for="byok-model">Model (optional — blank uses the provider default)</label>
+<input id="byok-model" type="text" placeholder="alibaba/qwen3.8-flash or models/gemini-3.8-flash">
+<label for="byok-key">API key (paste your own key here; it never enters code, a manifest, or a report)</label>
+<input id="byok-key" type="password" autocomplete="off">
+<p><button id="byok-save">Save BYOK profile in this browser</button>
+<button id="byok-clear" class="secondary">Delete BYOK profile</button></p>
+<p id="byok-status" class="muted">No BYOK profile saved. Demo loop works without a key.</p>
+</section>
+<section>
+<h2>§6 7-Item Spec Compliance Live Inspector</h2>
+<p><button id="run-inspector">Run the 7 checks now</button></p>
+<div id="inspector"><p class="muted">Press the button. Checks run live in this browser against this site's manifest, network and links, plus the peer manifest.</p></div>
+</section>
+<section>
+<h2>Peer site</h2>
+<p>VeriPulse Evidence Hub: <a href="http://localhost:8080/">http://localhost:8080/</a> (network <code>veripulse_evidence_hub</code>). Linked both ways via <code>links.json</code>.</p>
+<p class="muted">M2. Local dev serves this site on http://localhost:8081; production deployment must use HTTPS with CORS enabled for public agent artifacts (§3.3). One live Gemini BYOK inference call was run during M2 verification (see the M2 report); the key was cleared immediately afterwards and never entered any file.</p>
+</section>
+</main>
+<script>
+window.AEGIS_CFG = {
+  site: 'B', base: location.origin + location.pathname.replace(/[^/]*$/, ''), network: 'alpharadar_defi_mesh', front: 'alpharadar_front',
+  peerUrl: 'https://leefanqing.github.io/aegisweb/veripulse/veripulse_evidence_hub', peerNetwork: 'veripulse_evidence_hub', peerName: 'VeriPulse',
+  protocolSlug: 'veda',
+  claim: 'Veda — rank #1 pre-token protocol, implied FDV $277,428,680 (eight-factor model)'
+};
+AegisApp.wire(window.AEGIS_CFG);
+</script>
+</body>
+</html>

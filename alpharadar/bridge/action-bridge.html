@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Action bridge — AegisWeb</title></head>
+<body><p>Origin-checked action bridge placeholder (M1). Cross-site actions are an extension and are not required for MVP conformance; this page exists so the manifest bridge path resolves.</p>
+<script>
+window.addEventListener('message', function (e) {
+  // M1: accept no action messages; the bridge only acknowledges origin.
+  if (e.source && e.data && e.data.type === 'aegis-ping') {
+    e.source.postMessage({ type: 'aegis-pong', ok: true }, e.origin);
+  }
+});
+</script></body></html>

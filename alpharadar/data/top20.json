@@ -1,0 +1,1396 @@
+{
+ "as_of": "2026-11-14",
+ "source": "DefiLlama https://api.llama.fi/protocols, fetched 2026-11-14T01:18:33.201Z",
+ "model": "radar-8f-v2-preview",
+ "model_text": "Implied FDV = TVL x M_cat x F_momentum x F_maturity x F_chain x F_scale x F_tge x F_b2b x F_infra",
+ "note": "Top 20 pre-token protocols by implied FDV under the eight-factor model (TVL x 7 multipliers + F_infra). Snapshot 2026-11-14; Top 16 values verified identical to the v2 spotlight. Not investment advice; no token exists for these protocols.",
+ "rows": [
+  {
+   "slug": "veda",
+   "name": "Veda",
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Ink",
+    "Ethereum",
+    "Optimism",
+    "Monad",
+    "Plasma",
+    "Hyperliquid L1",
+    "Arbitrum",
+    "Base",
+    "Berachain",
+    "Sonic",
+    "Binance",
+    "BOB",
+    "Scroll"
+   ],
+   "tvl_usd": 1563415482,
+   "change_7d": -8.2898,
+   "listed_at": "2025-02-20",
+   "age_days": 632,
+   "implied_value_usd": 277428680,
+   "fdv_tvl": 0.1775,
+   "factors": {
+    "m_cat": 0.42,
+    "momentum": 0.856,
+    "maturity": 1.06,
+    "chain": 1.15,
+    "scale": 0.6616,
+    "tge": 0.85,
+    "b2b": 0.72,
+    "infra": 1.0
+   },
+   "tge_urgency": "LATE",
+   "rank": 1,
+   "subsector": "capital allocator vaults",
+   "farm_steps": [
+    {
+     "step": 1,
+     "text": "Deposit $250 of WETH or USDC into a Veda capital allocator vault on Ink and keep the position active for 30 days to earn automated DeFi strategy yield plus allocator tracking.",
+     "cost": "Cost: 250 of capital and about $8 of gas.",
+     "time": "Time: 15 minutes to set up."
+    },
+    {
+     "step": 2,
+     "text": "Commit an additional $250 into a 60-day time-locked Veda boring-vault deployment on Ink to maximize duration multipliers if a points program opens.",
+     "cost": "Cost: about $2 of gas a week.",
+     "time": "Time: 10 minutes a week."
+    },
+    {
+     "step": 3,
+     "text": "Route your Veda liquid vault receipt token on Ink into a native Ink DEX concentrated liquidity pool (+/- 2% range) for 4 weeks to stack Ink ecosystem incentives alongside Veda.",
+     "cost": "Cost: one extra swap, about $3 of gas.",
+     "time": "Time: 10 minutes."
+    },
+    {
+     "step": 4,
+     "text": "Hold at least $500 total balance on Ink, trigger 1 vault deposit or reward claim every 2 weeks, and stagger onchain actions across 72-hour intervals to avoid cluster flagging.",
+     "cost": "Cost: the 250 stays in the position.",
+     "time": "Time: 30 days or more."
+    },
+    {
+     "step": 5,
+     "text": "Watch Veda vault exchange rates against underlying assets; withdraw your $250 immediately if the receipt token trades at more than a 1.5% discount on Ink DEXs or TVL falls 20% in 7 days.",
+     "cost": "Cost: about $4 of gas to exit.",
+     "time": "Time: 10 minutes to unwind."
+    },
+    {
+     "step": 6,
+     "text": "Given Veda is 632 days old, monitor Veda official Discord and X channels for snapshot updates; claim strictly from the official Veda web app and never pay a claim tax.",
+     "cost": "Cost: no fee to check, and never pay to claim.",
+     "time": "Time: 10 minutes a week."
+    }
+   ]
+  },
+  {
+   "slug": "onre",
+   "name": "OnRe",
+   "category": "RWA",
+   "chains": [
+    "Solana"
+   ],
+   "tvl_usd": 308882355,
+   "change_7d": 0.1082,
+   "listed_at": "2025-07-14",
+   "age_days": 488,
+   "implied_value_usd": 162922554,
+   "fdv_tvl": 0.5275,
+   "factors": {
+    "m_cat": 0.32,
+    "momentum": 1.0019,
+    "maturity": 1.1149,
+    "chain": 1.02,
+    "scale": 0.8037,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "TGE WINDOW",
+   "rank": 2,
+   "subsector": "RWA reinsurance",
+   "farm_steps": [
+    {
+     "step": 1,
+     "text": "Deposit $150 of USDC into an OnRe RWA reinsurance yield pool on Solana and commit for at least 45 days to earn uncorrelated reinsurance yield plus protocol activity weight.",
+     "cost": "Cost: 150 of capital and about $8 of gas.",
+     "time": "Time: 15 minutes to set up."
+    },
+    {
+     "step": 2,
+     "text": "Roll your $150 OnRe position across two consecutive 30-day underwriting epochs on Solana (60 days total) to maximize duration-weighted metrics if a points program opens.",
+     "cost": "Cost: about $2 of gas a week.",
+     "time": "Time: 10 minutes a week."
+    },
+    {
+     "step": 3,
+     "text": "Pair your OnRe yield-bearing receipt token with USDC in a concentrated liquidity pool (+/- 1% range) on a Solana DEX like Kamino or Orca for 30 days to stack DEX rewards.",
+     "cost": "Cost: one extra swap, about $3 of gas.",
+     "time": "Time: 10 minutes."
+    },
+    {
+     "step": 4,
+     "text": "Hold at least $500 worth of SOL and SPL assets in your Solana wallet, claim or compound OnRe yield every 2 weeks, and space transactions by 24 to 48 hours.",
+     "cost": "Cost: the 150 stays in the position.",
+     "time": "Time: 30 days or more."
+    },
+    {
+     "step": 5,
+     "text": "RWA reinsurance carries offchain catastrophe loss and redemption-lock risk; exit your $150 at the epoch window if pool NAV drops by 3% or secondary DEX liquidity depegs by 2%.",
+     "cost": "Cost: about $4 of gas to exit.",
+     "time": "Time: 10 minutes to unwind."
+    },
+    {
+     "step": 6,
+     "text": "With OnRe at 488 days old, monitor official OnRe X and Discord channels for governance or TGE announcements; claim strictly through the official Solana dApp and never pay to claim.",
+     "cost": "Cost: no fee to check, and never pay to claim.",
+     "time": "Time: 10 minutes a week."
+    }
+   ]
+  },
+  {
+   "slug": "upshift",
+   "name": "Upshift",
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Ethereum",
+    "Stellar",
+    "Flare",
+    "Monad",
+    "Hyperliquid L1",
+    "Avalanche",
+    "Solana",
+    "Fluent",
+    "Base",
+    "Citrea",
+    "Sui",
+    "Plasma",
+    "Binance",
+    "Mezo",
+    "Ink"
+   ],
+   "tvl_usd": 499083733,
+   "change_7d": 8.3117,
+   "listed_at": "2024-12-04",
+   "age_days": 710,
+   "implied_value_usd": 131432744,
+   "fdv_tvl": 0.2633,
+   "factors": {
+    "m_cat": 0.42,
+    "momentum": 1.1443,
+    "maturity": 1.0261,
+    "chain": 1.15,
+    "scale": 0.7587,
+    "tge": 0.85,
+    "b2b": 0.72,
+    "infra": 1.0
+   },
+   "tge_urgency": "LATE",
+   "rank": 3,
+   "subsector": "capital allocator vaults",
+   "farm_steps": [
+    {
+     "step": 1,
+     "text": "Supply $150 of USDC or WETH into an Upshift capital allocator vault on Ethereum mainnet and hold for at least 45 days to accrue automated strategy yield and early depositor weight.",
+     "cost": "Cost: 150 of capital and about $8 of gas.",
+     "time": "Time: 15 minutes to set up."
+    },
+    {
+     "step": 2,
+     "text": "Allocate an extra $150 into Upshift higher-beta structured vaults for a 60-day uninterrupted window, or bridge Upshift positions to Monad for 30 days if cross-chain multipliers open.",
+     "cost": "Cost: about $2 of gas a week.",
+     "time": "Time: 10 minutes a week."
+    },
+    {
+     "step": 3,
+     "text": "Deploy $150 of liquid staked ETH (such as weETH or wstETH) into Upshift on Ethereum for 45 days to stack underlying restaking yield alongside Upshift allocator exposure.",
+     "cost": "Cost: one extra swap, about $3 of gas.",
+     "time": "Time: 10 minutes."
+    },
+    {
+     "step": 4,
+     "text": "Leave at least $500 in mainnet wallet equity, batch Upshift top-ups once every 3 weeks during <15 gwei gas windows, and space transactions by 48 hours for organic history.",
+     "cost": "Cost: the 150 stays in the position.",
+     "time": "Time: 30 days or more."
+    },
+    {
+     "step": 5,
+     "text": "Audit Upshift underlying borrower and strategy exposure monthly; queue a full withdrawal of your $150 if vault share value drops 2% unexpectedly or withdrawal queues exceed 14 days.",
+     "cost": "Cost: about $4 of gas to exit.",
+     "time": "Time: 10 minutes to unwind."
+    },
+    {
+     "step": 6,
+     "text": "With Upshift at 710 days old, closely watch official X and Discord announcements for a late-stage TGE window; claim exclusively via verified Upshift links and never pay to claim.",
+     "cost": "Cost: no fee to check, and never pay to claim.",
+     "time": "Time: 10 minutes a week."
+    }
+   ]
+  },
+  {
+   "slug": "opentrade",
+   "name": "OpenTrade",
+   "category": "RWA",
+   "chains": [
+    "Avalanche",
+    "Ethereum",
+    "Plume Mainnet"
+   ],
+   "tvl_usd": 241501527,
+   "change_7d": -1.642,
+   "listed_at": "2024-12-06",
+   "age_days": 708,
+   "implied_value_usd": 120503372,
+   "fdv_tvl": 0.499,
+   "factors": {
+    "m_cat": 0.32,
+    "momentum": 0.9705,
+    "maturity": 1.027,
+    "chain": 1.05,
+    "scale": 0.8278,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "LATE",
+   "rank": 4,
+   "subsector": "RWA credit vaults",
+   "farm_steps": [
+    {
+     "step": 1,
+     "text": "Allocate $150 USDC into an OpenTrade RWA credit vault on Avalanche for a 30-day maturity cycle to earn offchain Treasury or commercial credit yield.",
+     "cost": "Cost: 150 of capital and about $8 of gas.",
+     "time": "Time: 15 minutes to set up."
+    },
+    {
+     "step": 2,
+     "text": "Roll your $150 principal plus accrued interest across 3 consecutive 30-day OpenTrade vault epochs on Avalanche to maximize cumulative volume and duration weight if a points program opens.",
+     "cost": "Cost: about $2 of gas a week.",
+     "time": "Time: 10 minutes a week."
+    },
+    {
+     "step": 3,
+     "text": "Source your $150 USDC via an Avalanche DEX aggregator and deploy idle wallet funds into an Avalanche liquid staking token for 30 days to stack ecosystem incentives alongside OpenTrade.",
+     "cost": "Cost: one extra swap, about $3 of gas.",
+     "time": "Time: 10 minutes."
+    },
+    {
+     "step": 4,
+     "text": "Hold at least $500 in total assets on Avalanche, maintain a 2-week transaction cadence on other Avalanche dApps, and space OpenTrade subscriptions and redemptions by 96 hours.",
+     "cost": "Cost: the 150 stays in the position.",
+     "time": "Time: 30 days or more."
+    },
+    {
+     "step": 5,
+     "text": "Watch RWA credit default notices and USDC peg stability; if redemption queues delay payouts beyond 7 days past maturity or OpenTrade TVL drops 20% below $193M, exit at the next window.",
+     "cost": "Cost: about $4 of gas to exit.",
+     "time": "Time: 10 minutes to unwind."
+    },
+    {
+     "step": 6,
+     "text": "At 708 days old, OpenTrade is mature\\u2014watch official Discord and X channels for governance or TGE announcements, use only bookmarked official URLs, and never pay a claim fee.",
+     "cost": "Cost: no fee to check, and never pay to claim.",
+     "time": "Time: 10 minutes a week."
+    }
+   ]
+  },
+  {
+   "slug": "r25",
+   "name": "R25",
+   "category": "RWA",
+   "chains": [
+    "Pharos",
+    "Sui"
+   ],
+   "tvl_usd": 198206607,
+   "change_7d": 0.2987,
+   "listed_at": "2026-04-29",
+   "age_days": 199,
+   "implied_value_usd": 117483976,
+   "fdv_tvl": 0.5927,
+   "factors": {
+    "m_cat": 0.32,
+    "momentum": 1.0054,
+    "maturity": 1.15,
+    "chain": 1.05,
+    "scale": 0.8477,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "TGE WINDOW",
+   "rank": 5,
+   "subsector": "tokenized RWA",
+   "farm_steps": [
+    {
+     "step": 1,
+     "text": "Mint or purchase $150 worth of R25 tokenized RWA assets on Pharos and hold them in your wallet or native staking contract for 30 days to capture underlying real-world yield.",
+     "cost": "Cost: 150 of capital and about $8 of gas.",
+     "time": "Time: 15 minutes to set up."
+    },
+    {
+     "step": 2,
+     "text": "Supply $150 of R25 tokens into a paired stablecoin LP within a tight 1% price range on Pharos for 60 days to maximize liquidity weight if a points program opens.",
+     "cost": "Cost: about $2 of gas a week.",
+     "time": "Time: 10 minutes a week."
+    },
+    {
+     "step": 3,
+     "text": "Use R25 tokenized RWA as collateral or LP on a Pharos native DEX or lending protocol for 45 days to simultaneously farm Pharos chain incentives and R25 activity.",
+     "cost": "Cost: one extra swap, about $3 of gas.",
+     "time": "Time: 10 minutes."
+    },
+    {
+     "step": 4,
+     "text": "Keep a $500 minimum balance on Pharos, interact with at least 2 Pharos contracts every 2 weeks, and wait at least 48 hours between minting R25 and deploying it into DeFi.",
+     "cost": "Cost: the 150 stays in the position.",
+     "time": "Time: 30 days or more."
+    },
+    {
+     "step": 5,
+     "text": "Monitor the R25 secondary market price against its net asset value; if the token trades at a discount greater than 2% for more than 24 hours, swap or redeem your $150 back to USDC.",
+     "cost": "Cost: about $4 of gas to exit.",
+     "time": "Time: 10 minutes to unwind."
+    },
+    {
+     "step": 6,
+     "text": "With R25 at 199 days old, track official R25 X posts and documentation for a points dashboard or TGE notice; claim exclusively from official domains and never send funds to claim.",
+     "cost": "Cost: no fee to check, and never pay to claim.",
+     "time": "Time: 10 minutes a week."
+    }
+   ]
+  },
+  {
+   "slug": "symbiotic",
+   "name": "Symbiotic",
+   "category": "Collateral Markets",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 253923299,
+   "change_7d": -12.0318,
+   "listed_at": "2024-06-11",
+   "age_days": 886,
+   "implied_value_usd": 110559718,
+   "fdv_tvl": 0.4354,
+   "factors": {
+    "m_cat": 0.38,
+    "momentum": 0.7987,
+    "maturity": 0.9496,
+    "chain": 1.02,
+    "scale": 0.8228,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "LATE",
+   "rank": 6,
+   "subsector": "shared security restaking",
+   "farm_steps": [
+    {
+     "step": 1,
+     "text": "Restake $150 worth of wstETH or sUSDe into a Symbiotic shared security vault on Ethereum and maintain the deposit for 45 days to earn restaking rewards and points.",
+     "cost": "Cost: 150 of capital and about $8 of gas.",
+     "time": "Time: 15 minutes to set up."
+    },
+    {
+     "step": 2,
+     "text": "Delegate your $150 position to an active Symbiotic curator vault with full operator network coverage on Ethereum and hold uninterrupted for 90 days to maximize points accumulation.",
+     "cost": "Cost: about $2 of gas a week.",
+     "time": "Time: 10 minutes a week."
+    },
+    {
+     "step": 3,
+     "text": "Deposit $150 via a liquid restaking wrapper like Mellow on Ethereum that routes directly into Symbiotic vaults for 60 days to stack both curator rewards and Symbiotic points.",
+     "cost": "Cost: one extra swap, about $3 of gas.",
+     "time": "Time: 10 minutes."
+    },
+    {
+     "step": 4,
+     "text": "Keep at least $500 in mainnet Ethereum assets, maintain a 2-to-3 week mainnet transaction cadence, and wait at least 72 hours between minting LSTs and depositing into Symbiotic.",
+     "cost": "Cost: the 150 stays in the position.",
+     "time": "Time: 30 days or more."
+    },
+    {
+     "step": 5,
+     "text": "Because Symbiotic saw a -12.03% 7d TVL decline, monitor slashing terms and LST pegs; if slashing goes live with uncapped penalties or wstETH depegs by 2% for 12 hours, initiate the 7-day withdrawal.",
+     "cost": "Cost: about $4 of gas to exit.",
+     "time": "Time: 10 minutes to unwind."
+    },
+    {
+     "step": 6,
+     "text": "At 886 days old, Symbiotic is deep into its pre-TGE lifecycle\\u2014watch the official points dashboard, X, and Discord for snapshot cutoff news, use only official claim links, and never pay to claim.",
+     "cost": "Cost: no fee to check, and never pay to claim.",
+     "time": "Time: 10 minutes a week."
+    }
+   ]
+  },
+  {
+   "slug": "plume-vaults",
+   "name": "Plume Vaults",
+   "category": "RWA",
+   "chains": [
+    "Ethereum",
+    "Plume Mainnet",
+    "Solana",
+    "Binance",
+    "Avalanche"
+   ],
+   "tvl_usd": 211537977,
+   "change_7d": -3.081,
+   "listed_at": "2024-10-26",
+   "age_days": 749,
+   "implied_value_usd": 107480626,
+   "fdv_tvl": 0.5081,
+   "factors": {
+    "m_cat": 0.32,
+    "momentum": 0.9448,
+    "maturity": 1.0091,
+    "chain": 1.1,
+    "scale": 0.8411,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "LATE",
+   "rank": 7,
+   "subsector": "RWA yield vaults",
+   "farm_steps": [
+    {
+     "step": 1,
+     "text": "Deposit $150 USDC or USDT into Plume Vaults on Ethereum (or bridge to Plume Mainnet) and hold for 45 days to earn tokenized RWA yield.",
+     "cost": "Cost: 150 of capital and about $8 of gas.",
+     "time": "Time: 15 minutes to set up."
+    },
+    {
+     "step": 2,
+     "text": "Lock or maintain $150 in multi-asset RWA yield strategies within Plume Vaults for 60 consecutive days, adding $25 at day 30 to increase deposit consistency if a points program opens.",
+     "cost": "Cost: about $2 of gas a week.",
+     "time": "Time: 10 minutes a week."
+    },
+    {
+     "step": 3,
+     "text": "Bridge your Plume Vaults receipt tokens to Plume Mainnet and supply them into a Plume lending or DEX pool for 30 days to stack Plume ecosystem rewards alongside vault yield.",
+     "cost": "Cost: one extra swap, about $3 of gas.",
+     "time": "Time: 10 minutes."
+    },
+    {
+     "step": 4,
+     "text": "Hold a minimum $500 combined balance across Ethereum and Plume Mainnet, transact every 2 weeks on Plume dApps, and space vault deposits and redemptions by at least 72 hours.",
+     "cost": "Cost: the 150 stays in the position.",
+     "time": "Time: 30 days or more."
+    },
+    {
+     "step": 5,
+     "text": "Monitor RWA issuer solvency reports and vault redemption times; if share value drops by more than 1.5% or withdrawal queues exceed 10 days, redeem your $150 position immediately.",
+     "cost": "Cost: about $4 of gas to exit.",
+     "time": "Time: 10 minutes to unwind."
+    },
+    {
+     "step": 6,
+     "text": "At 749 days old, watch Plume Vaults announcements on official X and Discord for snapshot or reward distribution milestones; claim strictly from verified URLs and never pay fees to claim.",
+     "cost": "Cost: no fee to check, and never pay to claim.",
+     "time": "Time: 10 minutes a week."
+    }
+   ]
+  },
+  {
+   "slug": "curvance",
+   "name": "Curvance",
+   "category": "Lending",
+   "chains": [
+    "Monad"
+   ],
+   "tvl_usd": 136345059,
+   "change_7d": 0.6775,
+   "listed_at": "2025-11-27",
+   "age_days": 352,
+   "implied_value_usd": 98169391,
+   "fdv_tvl": 0.72,
+   "factors": {
+    "m_cat": 0.38,
+    "momentum": 1.0122,
+    "maturity": 1.15,
+    "chain": 1.02,
+    "scale": 0.8866,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "TGE WINDOW",
+   "rank": 8,
+   "subsector": "modular money market",
+   "farm_steps": [
+    {
+     "step": 1,
+     "text": "Supply $150 of yield-bearing collateral or stablecoins into Curvance's modular money market on Monad and hold for 30 days to earn lending APY.",
+     "cost": "Cost: 150 of capital and about $8 of gas.",
+     "time": "Time: 15 minutes to set up."
+    },
+    {
+     "step": 2,
+     "text": "Execute a conservative borrow loop on Curvance on Monad\\u2014borrow $60 against your $150 collateral (40% LTV) and redeposit for 45 days to amplify lending and borrowing weight if a points program opens.",
+     "cost": "Cost: about $2 of gas a week.",
+     "time": "Time: 10 minutes a week."
+    },
+    {
+     "step": 3,
+     "text": "Supply Monad liquid staking tokens or Monad DEX LP tokens worth $150 as collateral into Curvance on Monad for 30 days to stack Monad ecosystem incentives with Curvance activity.",
+     "cost": "Cost: one extra swap, about $3 of gas.",
+     "time": "Time: 10 minutes."
+    },
+    {
+     "step": 4,
+     "text": "Keep at least $500 total balance on Monad, interact with Curvance interest claims or debt adjustments every 2 weeks, and space loop transactions by at least 24 hours.",
+     "cost": "Cost: the 150 stays in the position.",
+     "time": "Time: 30 days or more."
+    },
+    {
+     "step": 5,
+     "text": "Keep your Curvance borrow LTV strictly below 55% on volatile collateral; if your health factor drops to 1.25 or LTV hits 65% during a Monad pullback, repay the $60 debt within 1 hour.",
+     "cost": "Cost: about $4 of gas to exit.",
+     "time": "Time: 10 minutes to unwind."
+    },
+    {
+     "step": 6,
+     "text": "At 352 days old, watch Curvance's official X, Discord, and app interface for TGE and snapshot updates; connect only to the official Curvance domain and never pay upfront tokens to claim.",
+     "cost": "Cost: no fee to check, and never pay to claim.",
+     "time": "Time: 10 minutes a week."
+    }
+   ]
+  },
+  {
+   "slug": "steakhouse-financial",
+   "name": "Steakhouse Financial",
+   "category": "Risk Curators",
+   "chains": [
+    "Base",
+    "Ethereum",
+    "Robinhood Chain",
+    "Arbitrum",
+    "Solana",
+    "Monad",
+    "Arc",
+    "Katana",
+    "Polygon",
+    "Unichain",
+    "Corn"
+   ],
+   "tvl_usd": 2753981495,
+   "change_7d": -2.1935,
+   "listed_at": "2025-05-20",
+   "age_days": 543,
+   "implied_value_usd": 93721906,
+   "fdv_tvl": 0.034,
+   "factors": {
+    "m_cat": 0.42,
+    "momentum": 0.9606,
+    "maturity": 1.0987,
+    "chain": 1.15,
+    "scale": 0.6181,
+    "tge": 0.6,
+    "b2b": 0.18,
+    "infra": 1.0
+   },
+   "tge_urgency": "LATE",
+   "rank": 9,
+   "subsector": "risk curator vaults",
+   "farm_steps": [
+    {
+     "step": 1,
+     "text": "Deposit $250 of USDC into a Steakhouse Financial curated lending vault on Base and hold for at least 30 days to earn underlying lending yield plus eligibility if a points program opens.",
+     "cost": "Cost: 250 of capital and about $8 of gas.",
+     "time": "Time: 15 minutes to set up."
+    },
+    {
+     "step": 2,
+     "text": "Loop your Steakhouse Financial vault receipt token up to 2x leverage by borrowing $200 of USDC against it for 45 days to maximize capital-weighted activity metrics.",
+     "cost": "Cost: about $2 of gas a week.",
+     "time": "Time: 10 minutes a week."
+    },
+    {
+     "step": 3,
+     "text": "Supply your Steakhouse Financial vault shares on Base into a compatible Morpho or Pendle market on Base for 30 days to stack dual protocol incentives on the same $250 principal.",
+     "cost": "Cost: one extra swap, about $3 of gas.",
+     "time": "Time: 10 minutes."
+    },
+    {
+     "step": 4,
+     "text": "Maintain at least $500 total wallet equity on Base, execute 1 rebalance or yield compound every 2 weeks, and space transactions by at least 48 hours to pass anti-Sybil filters.",
+     "cost": "Cost: the 250 stays in the position.",
+     "time": "Time: 30 days or more."
+    },
+    {
+     "step": 5,
+     "text": "Monitor underlying vault collateral utilization on Base; unwind your $250 position immediately if bad debt exceeds 1% of vault TVL or if borrower utilization stays at 100% for 24 hours.",
+     "cost": "Cost: about $4 of gas to exit.",
+     "time": "Time: 10 minutes to unwind."
+    },
+    {
+     "step": 6,
+     "text": "At 543 days old, watch Steakhouse Financial official X and governance forums for a potential TGE window; claim only via verified domain links and never pay an upfront fee to claim.",
+     "cost": "Cost: no fee to check, and never pay to claim.",
+     "time": "Time: 10 minutes a week."
+    }
+   ]
+  },
+  {
+   "slug": "tori-finance",
+   "name": "Tori Finance",
+   "category": "Basis Trading",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 77392441,
+   "change_7d": 4.6366,
+   "listed_at": "2026-06-24",
+   "age_days": 143,
+   "implied_value_usd": 75534964,
+   "fdv_tvl": 0.976,
+   "factors": {
+    "m_cat": 0.45,
+    "momentum": 1.0825,
+    "maturity": 1.15,
+    "chain": 1.02,
+    "scale": 0.9489,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "TGE WINDOW",
+   "rank": 10,
+   "subsector": "ETH basis trading",
+   "farm_steps": [
+    {
+     "step": 1,
+     "text": "Deposit $100 of ETH or wstETH into Tori Finance's ETH basis trading vault on Ethereum mainnet for 30 days to capture funding rate arbitrage yield and early user status.",
+     "cost": "Cost: 100 of capital and about $8 of gas.",
+     "time": "Time: 15 minutes to set up."
+    },
+    {
+     "step": 2,
+     "text": "Lock your $100 basis receipt token for 60 days or add $25 in fresh volume every 3 weeks to capture the highest activity multiplier on Tori Finance if a points program opens.",
+     "cost": "Cost: about $2 of gas a week.",
+     "time": "Time: 10 minutes a week."
+    },
+    {
+     "step": 3,
+     "text": "Pair your Tori Finance yield-bearing receipt token in an Ethereum Curve or Uniswap v3 narrow-range LP for 28 days to stack DEX swap fees and potential partner protocol incentives.",
+     "cost": "Cost: one extra swap, about $3 of gas.",
+     "time": "Time: 10 minutes."
+    },
+    {
+     "step": 4,
+     "text": "Hold at least $500 total value on your Ethereum address, executing independent mainnet transactions every 2 weeks with 18-to-36-hour delays after funding the wallet.",
+     "cost": "Cost: the 100 stays in the position.",
+     "time": "Time: 30 days or more."
+    },
+    {
+     "step": 5,
+     "text": "Watch perpetual ETH funding rates and backing ratios on Tori Finance; redeem your $100 position if funding stays negative for 7 consecutive days or the receipt depegs by 1.0%.",
+     "cost": "Cost: about $4 of gas to exit.",
+     "time": "Time: 10 minutes to unwind."
+    },
+    {
+     "step": 6,
+     "text": "At 143 days old, Tori Finance approaches a typical mid-year milestone; watch Tori Finance's official X and Discord for a points dashboard or TGE notice, claiming strictly via official links without claim fees.",
+     "cost": "Cost: no fee to check, and never pay to claim.",
+     "time": "Time: 10 minutes a week."
+    }
+   ]
+  },
+  {
+   "slug": "tydro",
+   "name": "Tydro",
+   "category": "Lending",
+   "chains": [
+    "Ink"
+   ],
+   "tvl_usd": 111314194,
+   "change_7d": -4.8885,
+   "listed_at": "2025-10-16",
+   "age_days": 394,
+   "implied_value_usd": 72107142,
+   "fdv_tvl": 0.6478,
+   "factors": {
+    "m_cat": 0.38,
+    "momentum": 0.9131,
+    "maturity": 1.1417,
+    "chain": 1.0,
+    "scale": 0.9084,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "TGE WINDOW",
+   "rank": 11,
+   "subsector": "Ink lending market",
+   "farm_steps": [
+    {
+     "step": 1,
+     "text": "Supply $150 of ETH or USDC into Tydro's core lending market on the Ink chain for 30 days to earn supply APY and register active liquidity footprints.",
+     "cost": "Cost: 150 of capital and about $8 of gas.",
+     "time": "Time: 15 minutes to set up."
+    },
+    {
+     "step": 2,
+     "text": "Borrow $75 of stablecoins against your $150 collateral on Tydro and maintain a 2x recursive borrow loop for 4 weeks to maximize lending weight if a points program opens.",
+     "cost": "Cost: about $2 of gas a week.",
+     "time": "Time: 10 minutes a week."
+    },
+    {
+     "step": 3,
+     "text": "Bridge assets via Ink's canonical bridge and deploy borrowed stablecoins from Tydro into an Ink DEX pool for 21 days to stack Ink network incentives with Tydro activity.",
+     "cost": "Cost: one extra swap, about $3 of gas.",
+     "time": "Time: 10 minutes."
+    },
+    {
+     "step": 4,
+     "text": "Retain at least $500 in liquid balances on Ink, interacting with Tydro and 2 other Ink contracts on a bi-weekly cadence spaced at least 24 hours apart.",
+     "cost": "Cost: the 150 stays in the position.",
+     "time": "Time: 30 days or more."
+    },
+    {
+     "step": 5,
+     "text": "Keep your Tydro borrow health factor above 1.45 (under 65% LTV); repay debt and unwind the $75 borrow loop immediately if collateral LTV crosses 72% during market drawdowns.",
+     "cost": "Cost: about $4 of gas to exit.",
+     "time": "Time: 10 minutes to unwind."
+    },
+    {
+     "step": 6,
+     "text": "At 394 days old, Tydro is prime for a snapshot; follow Tydro's official X and Discord channels for TGE announcements, verifying contract addresses and never paying an upfront fee to claim.",
+     "cost": "Cost: no fee to check, and never pay to claim.",
+     "time": "Time: 10 minutes a week."
+    }
+   ]
+  },
+  {
+   "slug": "axis",
+   "name": "Axis",
+   "category": "Basis Trading",
+   "chains": [
+    "Ethereum"
+   ],
+   "tvl_usd": 70145354,
+   "change_7d": 2.3316,
+   "listed_at": "2026-08-20",
+   "age_days": 86,
+   "implied_value_usd": 66285367,
+   "fdv_tvl": 0.945,
+   "factors": {
+    "m_cat": 0.45,
+    "momentum": 1.0418,
+    "maturity": 1.1433,
+    "chain": 1.02,
+    "scale": 0.9602,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "EARLY",
+   "rank": 12,
+   "subsector": "ETH basis trading",
+   "farm_steps": [
+    {
+     "step": 1,
+     "text": "Deposit $100 of ETH or stETH into Axis's ETH basis trading vault on Ethereum mainnet for 30 days to earn delta-neutral funding yield.",
+     "cost": "Cost: 100 of capital and about $8 of gas.",
+     "time": "Time: 15 minutes to set up."
+    },
+    {
+     "step": 2,
+     "text": "Commit your $100 Axis synthetic receipt to a 60-day staking lock or compound yield every 21 days to secure the highest weight multiplier if a points program opens.",
+     "cost": "Cost: about $2 of gas a week.",
+     "time": "Time: 10 minutes a week."
+    },
+    {
+     "step": 3,
+     "text": "Supply your Axis basis receipt token into an Ethereum yield-splitting market or stable-swap LP within a 1% range for 4 weeks to farm secondary DeFi points alongside Axis.",
+     "cost": "Cost: one extra swap, about $3 of gas.",
+     "time": "Time: 10 minutes."
+    },
+    {
+     "step": 4,
+     "text": "Hold $500 or more in ETH and blue-chip tokens on your Ethereum wallet, spacing Axis interactions across a 3-week cadence with at least 24 hours between onchain steps.",
+     "cost": "Cost: the 100 stays in the position.",
+     "time": "Time: 30 days or more."
+    },
+    {
+     "step": 5,
+     "text": "Check Ethereum perp funding rates and custodian exchange exposure for Axis weekly; unwind your $100 deposit if annualized funding drops below -3% for 5 days or peg slips 1.0%.",
+     "cost": "Cost: about $4 of gas to exit.",
+     "time": "Time: 10 minutes to unwind."
+    },
+    {
+     "step": 6,
+     "text": "At 86 days old, Axis is in its early growth window; monitor Axis's official X account and Ethereum app for a points tracker or TGE news, claiming strictly via official URLs without paying claim fees.",
+     "cost": "Cost: no fee to check, and never pay to claim.",
+     "time": "Time: 10 minutes a week."
+    }
+   ]
+  },
+  {
+   "slug": "valos",
+   "name": "Valos",
+   "category": "RWA",
+   "chains": [
+    "Monad"
+   ],
+   "tvl_usd": 106328133,
+   "change_7d": 0.1453,
+   "listed_at": "2026-07-24",
+   "age_days": 113,
+   "implied_value_usd": 65793298,
+   "fdv_tvl": 0.6188,
+   "factors": {
+    "m_cat": 0.32,
+    "momentum": 1.0026,
+    "maturity": 1.15,
+    "chain": 1.02,
+    "scale": 0.9134,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "TGE WINDOW",
+   "rank": 13,
+   "subsector": "Monad RWA",
+   "farm_steps": [
+    {
+     "step": 1,
+     "text": "Mint or deposit $150 of USDC into Valos's tokenized RWA treasury market on the Monad chain and hold for 30 days to accrue real-world asset yield.",
+     "cost": "Cost: 150 of capital and about $8 of gas.",
+     "time": "Time: 15 minutes to set up."
+    },
+    {
+     "step": 2,
+     "text": "Lock your $150 Valos RWA tokens in a 60-day staking gauge or vote on Monad gauge weights every 14 days to maximize multipliers if a points program opens.",
+     "cost": "Cost: about $2 of gas a week.",
+     "time": "Time: 10 minutes a week."
+    },
+    {
+     "step": 3,
+     "text": "Use your $150 Valos RWA receipt token as collateral on a Monad lending market to borrow $60 in stablecoins for 3 weeks, stacking Monad ecosystem rewards with Valos.",
+     "cost": "Cost: one extra swap, about $3 of gas.",
+     "time": "Time: 10 minutes."
+    },
+    {
+     "step": 4,
+     "text": "Maintain at least $500 in total liquidity on Monad, executing 2 to 3 distinct contract interactions every 2 weeks with 12-to-48-hour intervals after bridging.",
+     "cost": "Cost: the 150 stays in the position.",
+     "time": "Time: 30 days or more."
+    },
+    {
+     "step": 5,
+     "text": "Verify off-chain reserve attestations and onchain secondary DEX liquidity on Monad; exit your $150 Valos position if secondary pool slippage exceeds 1.5% or attestations lag by 14 days.",
+     "cost": "Cost: about $4 of gas to exit.",
+     "time": "Time: 10 minutes to unwind."
+    },
+    {
+     "step": 6,
+     "text": "At 113 days old, watch Valos's official X and Discord for Monad ecosystem snapshot announcements or a points page, claiming only from the verified Valos site and never paying a fee to claim.",
+     "cost": "Cost: no fee to check, and never pay to claim.",
+     "time": "Time: 10 minutes a week."
+    }
+   ]
+  },
+  {
+   "slug": "gauntlet",
+   "name": "Gauntlet",
+   "category": "Risk Curators",
+   "chains": [
+    "Base",
+    "Binance",
+    "Ethereum",
+    "Arbitrum",
+    "Stable",
+    "Morph",
+    "Solana",
+    "Hyperliquid L1",
+    "Polygon",
+    "Optimism",
+    "Unichain",
+    "Katana",
+    "Arc",
+    "Tempo"
+   ],
+   "tvl_usd": 1577685462,
+   "change_7d": 5.645,
+   "listed_at": "2025-05-20",
+   "age_days": 543,
+   "implied_value_usd": 65726851,
+   "fdv_tvl": 0.0417,
+   "factors": {
+    "m_cat": 0.42,
+    "momentum": 1.0999,
+    "maturity": 1.0987,
+    "chain": 1.15,
+    "scale": 0.6609,
+    "tge": 0.6,
+    "b2b": 0.18,
+    "infra": 1.0
+   },
+   "tge_urgency": "LATE",
+   "rank": 14,
+   "subsector": "risk curator vaults",
+   "farm_steps": [
+    {
+     "step": 1,
+     "text": "Supply $250 of USDC or WETH into a Gauntlet risk-curated vault on Base and maintain the deposit for 30 days to capture optimized lending APY and future curator attribution.",
+     "cost": "Cost: 250 of capital and about $8 of gas.",
+     "time": "Time: 15 minutes to set up."
+    },
+    {
+     "step": 2,
+     "text": "Increase time-weighted exposure by locking or holding $500 across two distinct Gauntlet vaults (prime and balanced tiers) on Base for 60 consecutive days without withdrawing.",
+     "cost": "Cost: about $2 of gas a week.",
+     "time": "Time: 10 minutes a week."
+    },
+    {
+     "step": 3,
+     "text": "Bridge $250 via an unlaunched aggregator onto Base before depositing into Gauntlet, or post Gauntlet vault tokens into a Base yield-splitting market for 4 weeks to double-dip rewards.",
+     "cost": "Cost: one extra swap, about $3 of gas.",
+     "time": "Time: 10 minutes."
+    },
+    {
+     "step": 4,
+     "text": "Keep a minimum $500 balance across Base assets, interact with Gauntlet vaults once every 2 weeks, and leave at least 36 hours between deposits and collateral adjustments.",
+     "cost": "Cost: the 250 stays in the position.",
+     "time": "Time: 30 days or more."
+    },
+    {
+     "step": 5,
+     "text": "Track Gauntlet risk dashboard parameters weekly; exit your $250 vault position on Base if 7-day TVL drops more than 15% or if underlying market liquidation LTV exceeds 92%.",
+     "cost": "Cost: about $4 of gas to exit.",
+     "time": "Time: 10 minutes to unwind."
+    },
+    {
+     "step": 6,
+     "text": "With Gauntlet at 543 days of operation, track official X announcements and any emerging points dashboard; verify contract addresses before claiming and never pay ETH or USDC to unlock allocations.",
+     "cost": "Cost: no fee to check, and never pay to claim.",
+     "time": "Time: 10 minutes a week."
+    }
+   ]
+  },
+  {
+   "slug": "ember",
+   "name": "Ember",
+   "category": "RWA",
+   "chains": [
+    "Ethereum",
+    "Sui",
+    "Base",
+    "Pharos",
+    "Monad",
+    "Arbitrum"
+   ],
+   "tvl_usd": 90012351,
+   "change_7d": -5.9593,
+   "listed_at": "2025-09-17",
+   "age_days": 423,
+   "implied_value_usd": 54876152,
+   "fdv_tvl": 0.6097,
+   "factors": {
+    "m_cat": 0.32,
+    "momentum": 0.8947,
+    "maturity": 1.1334,
+    "chain": 1.12,
+    "scale": 0.9319,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "TGE WINDOW",
+   "rank": 15,
+   "subsector": "RWA yield vaults",
+   "farm_steps": [
+    {
+     "step": 1,
+     "text": "Deposit $100 of USDC into Ember's RWA yield vaults on Ethereum mainnet (or Sui for lower gas) and hold for 35 days to capture tokenized real-world yield.",
+     "cost": "Cost: 100 of capital and about $8 of gas.",
+     "time": "Time: 15 minutes to set up."
+    },
+    {
+     "step": 2,
+     "text": "Select a 60-day vault lockup tier on Ember or add $25 to your RWA vault position every 3 weeks to qualify for higher activity tiers if a points program opens.",
+     "cost": "Cost: about $2 of gas a week.",
+     "time": "Time: 10 minutes a week."
+    },
+    {
+     "step": 3,
+     "text": "Bridge or mint $100 of Ember RWA vault shares on Sui or Base and supply them as collateral in a native Sui or Base lending pool for 4 weeks to stack chain rewards.",
+     "cost": "Cost: one extra swap, about $3 of gas.",
+     "time": "Time: 10 minutes."
+    },
+    {
+     "step": 4,
+     "text": "Leave at least $500 across your active Ethereum and Sui wallets, spacing Ember deposits and secondary DeFi trades by at least 24 hours on a 2-week cadence.",
+     "cost": "Cost: the 100 stays in the position.",
+     "time": "Time: 30 days or more."
+    },
+    {
+     "step": 5,
+     "text": "Watch Ember's RWA redemption queue times and 7-day TVL trends (currently -5.96%); initiate withdrawal of your $100 if redemption delays exceed 10 days or vault NAV drops 1.5%.",
+     "cost": "Cost: about $4 of gas to exit.",
+     "time": "Time: 10 minutes to unwind."
+    },
+    {
+     "step": 6,
+     "text": "At 423 days old, Ember is late-stage for a TGE window; monitor Ember's official Discord, X, and web app for claim portals, verifying official links and never paying any token fee to claim.",
+     "cost": "Cost: no fee to check, and never pay to claim.",
+     "time": "Time: 10 minutes a week."
+    }
+   ]
+  },
+  {
+   "slug": "lagoon",
+   "name": "Lagoon",
+   "category": "Onchain Capital Allocator",
+   "chains": [
+    "Ethereum",
+    "Arbitrum",
+    "Base",
+    "Binance",
+    "Avalanche",
+    "Plasma",
+    "Hyperliquid L1",
+    "TAC",
+    "Hemi",
+    "Linea",
+    "Rayls",
+    "Monad",
+    "Robinhood Chain",
+    "Optimism",
+    "Katana",
+    "Sonic",
+    "Mantle",
+    "Arc",
+    "Berachain",
+    "Flare",
+    "Polygon",
+    "Unichain",
+    "World Chain"
+   ],
+   "tvl_usd": 151263522,
+   "change_7d": -3.2955,
+   "listed_at": "2024-12-23",
+   "age_days": 691,
+   "implied_value_usd": 38107244,
+   "fdv_tvl": 0.2519,
+   "factors": {
+    "m_cat": 0.42,
+    "momentum": 0.941,
+    "maturity": 1.0343,
+    "chain": 1.15,
+    "scale": 0.8756,
+    "tge": 0.85,
+    "b2b": 0.72,
+    "infra": 1.0
+   },
+   "tge_urgency": "LATE",
+   "rank": 16,
+   "subsector": "capital allocator vaults",
+   "farm_steps": [
+    {
+     "step": 1,
+     "text": "Deposit $150 USDC or WETH into a Lagoon capital allocator vault on Ethereum and leave it deployed for 45 days to earn automated DeFi strategy yield.",
+     "cost": "Cost: 150 of capital and about $8 of gas.",
+     "time": "Time: 15 minutes to set up."
+    },
+    {
+     "step": 2,
+     "text": "Hold your $150 Lagoon vault shares through at least 4 weekly settlement epochs (28+ days) without withdrawing to build uninterrupted time-weighted balance if a points program opens.",
+     "cost": "Cost: about $2 of gas a week.",
+     "time": "Time: 10 minutes a week."
+    },
+    {
+     "step": 3,
+     "text": "Select a Lagoon vault on Ethereum that allocates into underlying restaking or lending protocols with active rewards so your $150 stacks downstream protocol yield for 45 days.",
+     "cost": "Cost: one extra swap, about $3 of gas.",
+     "time": "Time: 10 minutes."
+    },
+    {
+     "step": 4,
+     "text": "Maintain at least $500 in ETH and stablecoins on Ethereum mainnet, transact on Ethereum every 3 weeks during sub-15 gwei gas windows, and space Lagoon actions by 72 hours.",
+     "cost": "Cost: the 150 stays in the position.",
+     "time": "Time: 30 days or more."
+    },
+    {
+     "step": 5,
+     "text": "Audit the Lagoon vault's underlying protocol exposures weekly; if vault share price draws down more than 3% in 7 days or TVL drops 15% below $128M, queue a full $150 withdrawal.",
+     "cost": "Cost: about $4 of gas to exit.",
+     "time": "Time: 10 minutes to unwind."
+    },
+    {
+     "step": 6,
+     "text": "At 691 days old, watch Lagoon's official X, Discord, and app interface for retrospective snapshot announcements; verify claim URLs from multiple official sources and never pay to claim.",
+     "cost": "Cost: no fee to check, and never pay to claim.",
+     "time": "Time: 10 minutes a week."
+    }
+   ]
+  },
+  {
+   "slug": "lofty",
+   "name": "Lofty",
+   "category": "RWA",
+   "chains": [
+    "Algorand"
+   ],
+   "tvl_usd": 101135900,
+   "change_7d": 0.025,
+   "listed_at": "2022-08-04",
+   "age_days": 1563,
+   "implied_value_usd": 36418318,
+   "fdv_tvl": 0.3601,
+   "factors": {
+    "m_cat": 0.32,
+    "momentum": 1.0004,
+    "maturity": 0.85,
+    "chain": 1.0,
+    "scale": 0.9189,
+    "tge": 0.8,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "LATE",
+   "rank": 17,
+   "subsector": "RWA real estate",
+   "farm_steps": [
+    {
+     "step": 1,
+     "text": "Purchase $150 of fractionalized real estate property tokens on Lofty on the Algorand chain and hold the position for at least 60 days to earn daily USD rental yield distributions.",
+     "cost": "Cost: 150 of capital and about $8 of gas.",
+     "time": "Time: 15 minutes to set up."
+    },
+    {
+     "step": 2,
+     "text": "Reinvest $50 of accrued rental yield or secondary-market liquidity into 3 distinct Lofty property pools on Algorand every 30 days to build multi-asset RWA activity weight if a points program opens.",
+     "cost": "Cost: about $2 of gas a week.",
+     "time": "Time: 10 minutes a week."
+    },
+    {
+     "step": 3,
+     "text": "Pair your Algorand wallet activity by supplying $150 of ALGO or USDC on Folks Finance on Algorand for 4 weeks to stack parallel Algorand DeFi incentives alongside your Lofty RWA holdings.",
+     "cost": "Cost: one extra swap, about $3 of gas.",
+     "time": "Time: 10 minutes."
+    },
+    {
+     "step": 4,
+     "text": "Keep at least $500 in combined Algorand ecosystem value (ALGO plus Lofty property tokens), spacing property token purchases at least 72 hours apart across an 8-week active cadence.",
+     "cost": "Cost: the 150 stays in the position.",
+     "time": "Time: 30 days or more."
+    },
+    {
+     "step": 5,
+     "text": "Watch property occupancy rates and secondary market liquidity discounts on Lofty; exit your fractional tokens on the Lofty marketplace if a property's rental yield drops 30% below projection or Algorand DEX liquidity thins.",
+     "cost": "Cost: about $4 of gas to exit.",
+     "time": "Time: 10 minutes to unwind."
+    },
+    {
+     "step": 6,
+     "text": "At 1,563 days old, watch Lofty's official X, Discord, and dashboard governance updates for any retroactive RWA holder snapshot, using only verified lofty.ai links and never paying ALGO to unlock a claim.",
+     "cost": "Cost: no fee to check, and never pay to claim.",
+     "time": "Time: 10 minutes a week."
+    }
+   ]
+  },
+  {
+   "slug": "usdd",
+   "name": "USDD",
+   "category": "CDP",
+   "chains": [
+    "Tron",
+    "Ethereum",
+    "Binance"
+   ],
+   "tvl_usd": 1055793606,
+   "change_7d": -2.8062,
+   "listed_at": "2025-03-13",
+   "age_days": 611,
+   "implied_value_usd": 35595654,
+   "fdv_tvl": 0.0337,
+   "factors": {
+    "m_cat": 0.38,
+    "momentum": 0.9497,
+    "maturity": 1.0691,
+    "chain": 1.05,
+    "scale": 0.6935,
+    "tge": 0.12,
+    "b2b": 1.0,
+    "infra": 1.0
+   },
+   "tge_urgency": "LATE",
+   "rank": 18,
+   "subsector": "CDP stablecoin",
+   "farm_steps": [
+    {
+     "step": 1,
+     "text": "Lock $250 worth of TRX or USDT in the USDD CDP portal on Tron to mint at least $125 of USDD and maintain the vault for 30 days to earn stability incentives.",
+     "cost": "Cost: 250 of capital and about $8 of gas.",
+     "time": "Time: 15 minutes to set up."
+    },
+    {
+     "step": 2,
+     "text": "Boost protocol weight by supplying $125 of minted USDD into a Tron lending or PSM liquidity pool and executing $500 of monthly USDD swap volume over 6 weeks.",
+     "cost": "Cost: about $2 of gas a week.",
+     "time": "Time: 10 minutes a week."
+    },
+    {
+     "step": 3,
+     "text": "Pair $125 of USDD with USDT on SunSwap on Tron for 30 days to capture trading fees and Tron ecosystem rewards on top of your active USDD CDP position.",
+     "cost": "Cost: one extra swap, about $3 of gas.",
+     "time": "Time: 10 minutes."
+    },
+    {
+     "step": 4,
+     "text": "Keep at least $500 of total assets in your Tron wallet, adjust collateral or claim yield every 2 weeks, and separate minting and LP transactions by at least 24 hours.",
+     "cost": "Cost: the 250 stays in the position.",
+     "time": "Time: 30 days or more."
+    },
+    {
+     "step": 5,
+     "text": "Maintain your USDD CDP collateralization ratio above 200% (max 50% LTV); repay debt and unwind immediately if TRX drops 20% in a day or if USDD depegs below $0.985.",
+     "cost": "Cost: about $4 of gas to exit.",
+     "time": "Time: 10 minutes to unwind."
+    },
+    {
+     "step": 6,
+     "text": "At 611 days of protocol age, watch USDD official X and governance portals if a new reward or points phase opens; use only bookmarked official URLs and never pay fees beyond standard Tron gas.",
+     "cost": "Cost: no fee to check, and never pay to claim.",
+     "time": "Time: 10 minutes a week."
+    }
+   ]
+  },
+  {
+   "slug": "current",
+   "name": "Current",
+   "category": "Lending",
+   "chains": [
+    "Sui"
+   ],
+   "tvl_usd": 49631964,
+   "change_7d": -7.8161,
+   "listed_at": "2026-03-31",
+   "age_days": 228,
+   "implied_value_usd": 34394535,
+   "fdv_tvl": 0.693,
+   "factors": {
+    "m_cat": 0.38,
+    "momentum": 0.8637,
+    "maturity": 1.15,
+    "chain": 1.02,
+    "scale": 1.0,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "TGE WINDOW",
+   "rank": 19,
+   "subsector": "Sui lending market",
+   "farm_steps": [
+    {
+     "step": 1,
+     "text": "Deposit $100 worth of SUI or USDC into Current on Sui as lending collateral for at least 45 days to earn base supply APR and establish an active money-market footprint.",
+     "cost": "Cost: 100 of capital and about $8 of gas.",
+     "time": "Time: 15 minutes to set up."
+    },
+    {
+     "step": 2,
+     "text": "Borrow $40 of stablecoins against your $100 collateral on Current and run 1 conservative recursive supply-borrow loop for 6 weeks to maximize utilization weight if a points program opens.",
+     "cost": "Cost: about $2 of gas a week.",
+     "time": "Time: 10 minutes a week."
+    },
+    {
+     "step": 3,
+     "text": "Supply liquid staked SUI (such as afSUI or haSUI) worth $100 as collateral on Current on Sui to stack liquid staking yield and ecosystem incentives on top of Current lending activity.",
+     "cost": "Cost: one extra swap, about $3 of gas.",
+     "time": "Time: 10 minutes."
+    },
+    {
+     "step": 4,
+     "text": "Maintain a minimum $500 wallet balance on Sui across native SUI and stables, space Current borrow and repay transactions by at least 72 hours, and log activity every 2 weeks for 8 weeks.",
+     "cost": "Cost: the 100 stays in the position.",
+     "time": "Time: 30 days or more."
+    },
+    {
+     "step": 5,
+     "text": "Cap your Current borrow LTV strictly at 55% to guard against SUI volatility liquidations, and unwind the loop immediately if your health factor drops below 1.35 or stablecoin pegs slip 1.5%.",
+     "cost": "Cost: about $4 of gas to exit.",
+     "time": "Time: 10 minutes to unwind."
+    },
+    {
+     "step": 6,
+     "text": "With Current at 228 days of age, track the Current dashboard, X, and Discord for points page updates or a 12-month TGE window, claiming strictly through the official Sui app URL with zero claim fee.",
+     "cost": "Cost: no fee to check, and never pay to claim.",
+     "time": "Time: 10 minutes a week."
+    }
+   ]
+  },
+  {
+   "slug": "b14g",
+   "name": "b14g",
+   "category": "Restaking",
+   "chains": [
+    "Bitcoin",
+    "CORE",
+    "Babylon Genesis"
+   ],
+   "tvl_usd": 173941404,
+   "change_7d": -28.5327,
+   "listed_at": "2024-12-20",
+   "age_days": 694,
+   "implied_value_usd": 32700326,
+   "fdv_tvl": 0.188,
+   "factors": {
+    "m_cat": 0.18,
+    "momentum": 0.6333,
+    "maturity": 1.033,
+    "chain": 1.03,
+    "scale": 0.861,
+    "tge": 1.0,
+    "b2b": 1.0,
+    "infra": 1.8
+   },
+   "tge_urgency": "LATE",
+   "rank": 20,
+   "subsector": "BTC restaking",
+   "farm_steps": [
+    {
+     "step": 1,
+     "text": "Restake $150 worth of BTC on Bitcoin (or wrapped BTC via CORE) through b14g for at least 60 days, sizing up for its $173.9M TVL to earn dual restaking rewards and validator yield.",
+     "cost": "Cost: 150 of capital and about $8 of gas.",
+     "time": "Time: 15 minutes to set up."
+    },
+    {
+     "step": 2,
+     "text": "Commit your $150 BTC stake to a 90-day lock or dual-staking tier pairing CORE tokens on b14g to hit the highest reward weight and restaking multiplier.",
+     "cost": "Cost: about $2 of gas a week.",
+     "time": "Time: 10 minutes a week."
+    },
+    {
+     "step": 3,
+     "text": "Route your BTC restaking position through b14g into Babylon Genesis finality providers on Babylon Genesis to stack Babylon ecosystem incentives with b14g restaking activity.",
+     "cost": "Cost: one extra swap, about $3 of gas.",
+     "time": "Time: 10 minutes."
+    },
+    {
+     "step": 4,
+     "text": "Maintain a $500+ total portfolio balance across Bitcoin and CORE wallets, space staking and reward-delegation txns by at least 7 days, and claim or restake yield once every 3 weeks.",
+     "cost": "Cost: the 150 stays in the position.",
+     "time": "Time: 30 days or more."
+    },
+    {
+     "step": 5,
+     "text": "Given b14g's -28.53% 7-day TVL slide, monitor slashing rules and wrapper pegs closely; unbond your $150 position if wrapped BTC depegs by more than 1.5% or 7-day TVL falls below $100M.",
+     "cost": "Cost: about $4 of gas to exit.",
+     "time": "Time: 10 minutes to unwind."
+    },
+    {
+     "step": 6,
+     "text": "At 694 days old, b14g is mature for a token snapshot; track b14g official X and Discord announcements and execute any future claim strictly via the official portal without paying upfront BTC or CORE fees.",
+     "cost": "Cost: no fee to check, and never pay to claim.",
+     "time": "Time: 10 minutes a week."
+    }
+   ]
+  }
+ ]
+}

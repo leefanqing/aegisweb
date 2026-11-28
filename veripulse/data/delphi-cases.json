@@ -1,0 +1,272 @@
+{
+ "source": "DoraHacks Delphi evidence submissions (12/12 sealed safety net, 2026-11-25/26)",
+ "asOf": "2026-11-26",
+ "count": 12,
+ "judged": 2,
+ "queued": 10,
+ "note": "Evidence only: these are the submitted evidence notes and their first-hand sources. No betting, no wagering, no odds placement.",
+ "cases": [
+  {
+   "slug": "wikipedia",
+   "title": "English Wikipedia article count",
+   "marketAddress": "0x7a17b76f7f1cda20e8bc5a88166c4732e6db39f5",
+   "submissionId": "3e08a241-d526-4545-8c2d-d495508e0acf",
+   "submittedAt": "2026-11-25T18:49:46Z",
+   "idempotencyKey": "oortkuiper-phase81-wikipedia-20261125-v1",
+   "payloadHash": "461c34536cee003072e5205c63c5c96fe2779236466bf2b1dc36531e0b49ebb3",
+   "status": "judged",
+   "verdict": "duplicate",
+   "outcome": "not_accepted",
+   "question": "Will English Wikipedia siteinfo API show ≥7,275,500 articles at 12:00 UTC on Dec 10, 2026?",
+   "yesOdds": 0.563349,
+   "closesAt": "2026-12-10T11:00:00.000Z",
+   "evidenceCutoffAt": "2026-12-09T11:00:00.000Z",
+   "potRemainingUsd": null,
+   "note": "2026-11-25 18:48 UTC siteinfo API: articles=7,269,178, 6,322 below the 7,275,500 threshold, about 14.7 days left, about 430 net new articles per day needed; recentchanges 24h (11-24 18:00Z to 11-25 18:00Z) main-namespace new pages 1,277 (gross).",
+   "links": [
+    "https://en.wikipedia.org/w/api.php?action=query&meta=siteinfo&siprop=statistics&format=json",
+    "https://en.wikipedia.org/w/api.php?action=query&list=recentchanges&rcnamespace=0&rcdir=newer&rcstart=2026-11-24T18:00:00Z&rcend=2026-11-25T18:00:00Z&format=json"
+   ]
+  },
+  {
+   "slug": "ietf",
+   "title": "IETF IESG DISCUSS on draft-ietf-mpls-mna-ioam",
+   "marketAddress": "0xda5d046f5bac4bbfa5abe32bc52787725548d4ee",
+   "submissionId": "b4ea2458-eda5-45a2-8bbe-77d475fb545a",
+   "submittedAt": "2026-11-25T18:49:48Z",
+   "idempotencyKey": "oortkuiper-phase81-ietf-20261125-v1",
+   "payloadHash": "e2be81cdf903ec159dac29e39a0907875648f7c69171040ad7dc19f0e6c74f34",
+   "status": "judged",
+   "verdict": "duplicate",
+   "outcome": "not_accepted",
+   "question": "Will any IESG member record a DISCUSS on draft-ietf-mpls-mna-ioam in the IETF Datatracker by 2026-12-03 23:59 UTC?",
+   "yesOdds": 0.32064,
+   "closesAt": "2026-12-03T12:00:00.000Z",
+   "evidenceCutoffAt": "2026-12-02T12:00:00.000Z",
+   "potRemainingUsd": null,
+   "note": "Datatracker: -18 uploaded 2026-11-25T01:47Z (after market creation 11-24 09:08Z); document in IESG Evaluation, IANA state Version Changed - Review Needed. Official ballot page 2026-11-25 ~18:50Z: 14 IESG members, only Jim Guichard Yes, 13 No Record, DISCUSS 0; 9 more YES/NO OBJECTION needed to pass.",
+   "links": [
+    "https://datatracker.ietf.org/doc/draft-ietf-mpls-mna-ioam/ballot/",
+    "https://datatracker.ietf.org/api/v1/doc/document/?name=draft-ietf-mpls-mna-ioam"
+   ]
+  },
+  {
+   "slug": "go",
+   "title": "Go 1.27.5 release",
+   "marketAddress": "0xf640443d15af94932e1a7294c15312f0ad9e1136",
+   "submissionId": "97784fd0-37d5-4516-9e6a-30d70795c924",
+   "submittedAt": "2026-11-25T19:29:39.424776+00:00",
+   "idempotencyKey": "oortkuiper-phase9-go-20261125-v1",
+   "payloadHash": "ebd8605659f050a19a0b1c1fdee56dee89926bb93ca33a91bb0bd6d603f972c5",
+   "status": "queued",
+   "verdict": null,
+   "outcome": null,
+   "question": "Will Go 1.27.5 be listed with a release date at go.dev/doc/devel/release by 2026-12-08 23:59 UTC?",
+   "yesOdds": 0.612991,
+   "closesAt": "2026-12-08T23:59:00.000Z",
+   "evidenceCutoffAt": "2026-12-07T23:59:00.000Z",
+   "potRemainingUsd": 19.6,
+   "note": "As of 2026-11-25 19:35 UTC, https://go.dev/dl/?mode=json lists go1.27.4 and go1.26.11 as the latest stable releases, and https://go.dev/doc/devel/release contains no entry for go1.27.5. No go1.27.5 release has been published since market creation on 2026-11-24. From the query timestamp, 13 days, 4 hours, and 24 minutes remain until the 2026-12-08 23:59 UTC resolution deadline.",
+   "links": [
+    "https://go.dev/dl/?mode=json",
+    "https://go.dev/doc/devel/release"
+   ]
+  },
+  {
+   "slug": "bun",
+   "title": "Bun v1.4.6 release",
+   "marketAddress": "0x921e39354e4bfc18251ad1b1c80eec1a3940ab82",
+   "submissionId": "117de3f6-4692-4536-a718-51fb1530bf02",
+   "submittedAt": "2026-11-25T19:29:40.169265+00:00",
+   "idempotencyKey": "oortkuiper-phase9-bun-20261125-v1",
+   "payloadHash": "70c4e9a563b7303bbe303e1d9c3555ffd51812a9617b8ba15dda36ab32f8e875",
+   "status": "queued",
+   "verdict": null,
+   "outcome": null,
+   "question": "Will oven-sh/bun publish a GitHub release tagged bun-v1.4.6 or later between Nov 28 and Dec 11, 2026 (UTC)?",
+   "yesOdds": 0.540478,
+   "closesAt": "2026-12-11T00:00:00.000Z",
+   "evidenceCutoffAt": "2026-12-10T00:00:00.000Z",
+   "potRemainingUsd": 19.38,
+   "note": "As of 2026-11-25 19:35 UTC, the GitHub Releases API for oven-sh/bun lists bun-v1.4.5 (published 2026-11-19T08:47:28Z) as the latest release, preceded by bun-v1.4.4 (2026-10-22) and bun-v1.4.3 (2026-10-10). No bun-v1.4.6 or later release exists. The 14-day qualifying window (2026-11-28 00:00 UTC through 2026-12-11 23:59 UTC) opens in about 52 hours from the query timestamp.",
+   "links": [
+    "https://api.github.com/repos/oven-sh/bun/releases?per_page=5",
+    "https://github.com/oven-sh/bun/releases"
+   ]
+  },
+  {
+   "slug": "node",
+   "title": "Node.js v26.14.0 release",
+   "marketAddress": "0x3c8a98eb4ebca3156af93bf85c76bb3ac13ab4b0",
+   "submissionId": "cfbb8f40-300a-4539-822b-38aaf50251f8",
+   "submittedAt": "2026-11-25T19:29:40.990488+00:00",
+   "idempotencyKey": "oortkuiper-phase9-node-20261125-v1",
+   "payloadHash": "0bf5460de6e3fbeac62ca7ee22b42d070230ac7fde63047e37e24d99f5a23291",
+   "status": "queued",
+   "verdict": null,
+   "outcome": null,
+   "question": "Will nodejs.org/dist/index.json list Node.js v26.14.0 or later with a release date on or before Dec 11, 2026?",
+   "yesOdds": 0.767552,
+   "closesAt": "2026-12-11T23:59:59.000Z",
+   "evidenceCutoffAt": "2026-12-10T23:59:59.000Z",
+   "potRemainingUsd": 15.76,
+   "note": "As of 2026-11-25 19:35 UTC, https://nodejs.org/dist/index.json lists v26.13.1 (dated 2026-11-10, LTS codename Lithium) as the latest v26.x release, preceded by v26.13.0 (2026-10-28) and v26.12.1 (2026-10-21). Newer entries in the index consist solely of v27.0.0-alpha builds. No v26.14.0 or higher v26.x release is listed, with 16 calendar days remaining through 2026-12-11.",
+   "links": [
+    "https://nodejs.org/dist/index.json"
+   ]
+  },
+  {
+   "slug": "korea",
+   "title": "South Korea 2027 budget bill",
+   "marketAddress": "0xbb2666746de61bb1b119398f4db48a53d64e20cd",
+   "submissionId": "825529b4-771a-4e38-b498-e708e8b7aa6b",
+   "submittedAt": "2026-11-25T19:29:41.648724+00:00",
+   "idempotencyKey": "oortkuiper-phase9-korea-20261125-v1",
+   "payloadHash": "412dd1b26af3ec213f45dcf354b5a21efc2f96cbf4f5d8f803f9420062b7c19b",
+   "status": "queued",
+   "verdict": null,
+   "outcome": null,
+   "question": "Will the Korean National Assembly pass the 2027 budget bill in a plenary vote by Dec 2, 2026 23:59 KST?",
+   "yesOdds": 0.666264,
+   "closesAt": "2026-12-02T14:59:00.000Z",
+   "evidenceCutoffAt": "2026-12-01T14:59:00.000Z",
+   "potRemainingUsd": 16.41,
+   "note": "On 2026-11-25, Chosun Biz reported that South Korea's National Assembly budget committee delayed its fund review; The Korea Herald reported inter-party disputes over the 2027 budget bill and a proposed semiconductor tax windfall 'future fund'; and Maeil Business Newspaper (MK) reported a scheduled two-day Assembly review of a 45 trillion won Future Response Fund. As of 2026-11-25, the 2027 budget bill remains in committee review and has not undergone a plenary vote, 7 days before the 2026-12-02 23:59 KST deadline.",
+   "links": [
+    "https://biz.chosun.com/en/en-policy/2026/11/25/4IACJ72XQVBDVAFFTZHCVCQ7HU/",
+    "https://www.koreaherald.com/article/10925840"
+   ]
+  },
+  {
+   "slug": "fide",
+   "title": "FIDE World Championship, Sindarov leads after Game 8",
+   "marketAddress": "0x42fdc3fb099766fd01289f215cd399146e1f224e",
+   "submissionId": "92849799-2de7-47ca-b694-a747a17695bf",
+   "submittedAt": "2026-11-25T20:01:06.233922+00:00",
+   "idempotencyKey": "oortkuiper-phase9-fide-20261125-v1",
+   "payloadHash": "a4338de03d15530a7530bd52cc5c4cb22ea3b64fddbb8066a8ed2a50d8382561",
+   "status": "queued",
+   "verdict": null,
+   "outcome": null,
+   "question": "After Game 8 (Dec 3, 2026), will Sindarov have strictly more points than Gukesh in the 2026 FIDE World Championship?",
+   "yesOdds": 0.659438,
+   "closesAt": "2026-12-03T13:00:00.000Z",
+   "evidenceCutoffAt": "2026-12-02T13:00:00.000Z",
+   "potRemainingUsd": null,
+   "note": "On Nov 25, 2026, Game 2 of the 2026 FIDE World Championship in Geneva between Gukesh (White, London System) and Sindarov ended in a 20-move draw by threefold repetition (Chess.com; Tribune India / ANI, Nov 25, 2026). After two games, the match score is tied at 1-1 with 12 games remaining. Game 3 is scheduled for Nov 26, 2026, with Sindarov playing White again. With the score level at 1-1, Sindarov must outscore Gukesh by at least 0.5 points across Games 3 through 8 to lead after Game 8 on Dec 3, 2026.",
+   "links": [
+    "https://www.chess.com/news/view/2026-fide-world-chess-championship-game-2",
+    "https://www.tribuneindia.com/news/sports/world-chess-championship-game-2-ends-in-quick-draw-between-gukesh-and-sindarov/"
+   ]
+  },
+  {
+   "slug": "aeschi",
+   "title": "Thomas Aeschi elected to Swiss Federal Council",
+   "marketAddress": "0xfdac0b329c1eeccb338d7acc0ec4b537dcfc58c2",
+   "submissionId": "a21e979a-3b18-4501-92d7-581916c42be8",
+   "submittedAt": "2026-11-25T20:01:08.034436+00:00",
+   "idempotencyKey": "oortkuiper-phase9-aeschi-20261125-v1",
+   "payloadHash": "c29c4a85f443a1994926595711e8dfb2103f032ea77b30bf5788e224d0a310e9",
+   "status": "queued",
+   "verdict": null,
+   "outcome": null,
+   "question": "Will Thomas Aeschi (SVP) be elected to the Swiss Federal Council by the Federal Assembly on Dec 9, 2026, succeeding Guy Parmelin, per parlament.ch?",
+   "yesOdds": 0.515014,
+   "closesAt": "2026-12-09T05:00:00.000Z",
+   "evidenceCutoffAt": "2026-12-08T05:00:00.000Z",
+   "potRemainingUsd": null,
+   "note": "On Nov 20, 2026, the SVP parliamentary group nominated Thomas Aeschi (37 votes, round 6) and Michael Graber (42 votes, round 7) to succeed Guy Parmelin. On Nov 25, 2026, SRF reported Council of States President Stefan Engler called both SVP candidates electable, while Swiss Observer reported Aeschi put his Dec 9 election chance at 50%. Also post-dating the Nov 20 ticket, Green, Green Liberal, Social Democrat, Liberal, and Centre councillors told SRG SSR they were open to voting for non-SVP candidates, and the Greens nominated Delphine Klopfenstein Broggini. The Assembly votes Dec 9, 2026 (123 votes required to win).",
+   "links": [
+    "https://en.wikipedia.org/wiki/2026_Swiss_Federal_Council_election",
+    "https://swissobserver.com/news/svp-candidates-succeed-guy-parmelin/"
+   ]
+  },
+  {
+   "slug": "france",
+   "title": "France invokes Article 49.3 on the 2027 PLFSS",
+   "marketAddress": "0x10f7f232cf20f579ef3929d699e49e8ffd4c1e94",
+   "submissionId": "3ca778de-4f44-4128-ab22-4a3321498f3e",
+   "submittedAt": "2026-11-25T20:01:08.693079+00:00",
+   "idempotencyKey": "oortkuiper-phase9-france-20261125-v1",
+   "payloadHash": "1638c8e1e58edd26c02474d723c74d9b3fcb791fd68d7d4d39d6474a72084620",
+   "status": "queued",
+   "verdict": null,
+   "outcome": null,
+   "question": "Will France invoke Article 49.3 on the 2027 PLFSS between Nov 28 and Dec 11, 2026?",
+   "yesOdds": 0.418946,
+   "closesAt": "2026-12-11T23:59:59.000Z",
+   "evidenceCutoffAt": "2026-12-10T23:59:59.000Z",
+   "potRemainingUsd": null,
+   "note": "On Nov 18, 2026, the Senate passed an amended 2027 social security budget (PLFSS) with a 14 billion euro deficit target, 1.3 billion above the government's 12.7 billion target. According to TF1 Info (Nov 25, 2026), the joint parity commission (CMP) of deputies and senators meets Nov 26, 2026, facing a constitutional deadline of midnight Nov 26. Per TF1 Info, if the CMP fails, the text returns to the National Assembly, where the government lacks a majority for an ordinary vote and must choose between Article 49.3 and ordinances. As of Nov 25, 2026, Article 49.3 had not been invoked.",
+   "links": [
+    "https://www.tf1info.fr/politique/commission-mixte-paritaire-49-3-ou-ordonnances-semaine-decisive-pour-le-budget-2027-de-la-securite-sociale-2477678.html",
+    "https://english.pravda.ru/news/world/173567-france-2027-social-security-bill-senate-pass/"
+   ]
+  },
+  {
+   "slug": "mexico",
+   "title": "Mexico November 2026 CPI at 3.80% or higher",
+   "marketAddress": "0xb50e81264ad92791f9849f7f83e0dbad03a39861",
+   "submissionId": "de59646d-72c6-43c1-9dd1-b2b11501f164",
+   "submittedAt": "2026-11-25T20:01:09.584577+00:00",
+   "idempotencyKey": "oortkuiper-phase9-mexico-20261125-v1",
+   "payloadHash": "f1313bdef2a4a99b0a0ebbe9ee65650c667e05af5303be4752df1b811cc568f5",
+   "status": "queued",
+   "verdict": null,
+   "outcome": null,
+   "question": "Will INEGI report Mexico's annual CPI (INPC) inflation for Nov 2026 at 3.80% or higher on Dec 9, 2026?",
+   "yesOdds": 0.52937,
+   "closesAt": "2026-12-09T10:00:00.000Z",
+   "evidenceCutoffAt": "2026-12-08T10:00:00.000Z",
+   "potRemainingUsd": null,
+   "note": "In a bulletin dated Nov 24, 2026 (published after the market's Nov 24, 2026 creation), INEGI reported annual inflation of 3.96% for the first half of November 2026, an increase from the full-month October reading. On Nov 25, 2026, Infobae reported that the rise to 3.96% was driven by electricity and fruit (tomato) prices. The first-half November reading of 3.96% is 0.16 percentage points above the market's 3.80% threshold, with second-half November data still pending ahead of INEGI's full-month November CPI release on Dec 9, 2026.",
+   "links": [
+    "https://www.inegi.org.mx/app/saladeprensa/noticia/11363",
+    "https://www.infobae.com/mexico/2026/11/25/inflacion-en-mexico-sube-a-396-en-noviembre-electricidad-y-frutas-presionan-los-precios/"
+   ]
+  },
+  {
+   "slug": "valencia",
+   "title": "Valencia Marathon men's winner under 2:03:00",
+   "marketAddress": "0x20dee82eb91956386496658e86ce5696edd09b25",
+   "submissionId": "76171fba-ccd4-4ed6-b81c-426e55a9de52",
+   "submittedAt": "2026-11-25T20:27:16.041477+00:00",
+   "idempotencyKey": "oortkuiper-phase10-valencia-20261125-v1",
+   "payloadHash": "7d29916580e7864f4574fa32ad47b05f1c0c64bbc700265b0b0922575c5d8597",
+   "status": "queued",
+   "verdict": null,
+   "outcome": null,
+   "question": "Will the men's winner of the Valencia Marathon on Dec 6, 2026 finish in under 2:03:00?",
+   "yesOdds": 0.566744,
+   "closesAt": "2026-12-06T06:00:00.000Z",
+   "evidenceCutoffAt": "2026-12-05T06:00:00.000Z",
+   "potRemainingUsd": 12.2,
+   "note": "Per timeanddate.com (14-day forecast updated November 25, 2026, 4:24 pm Valencia time, 11 days before race day), the December 6, 2026 Valencia forecast is mostly sunny, 63/48 F (17/9 C), 14 mph wind, 4% precipitation chance, and 32% humidity, following mostly 0-6% precipitation chances from November 26 to December 5. Defending champion John Korir previously won the 2025 Valencia Marathon on this course in 2:02:24 - 36 seconds under the 2:03:00 threshold - and also won Boston 2026. Entrant Yomif Kejelcha has withdrawn due to injury.",
+   "links": [
+    "https://www.timeanddate.com/weather/spain/valencia/ext",
+    "https://runninglookout.com/news/valencia-marathon-2026-final-entry-list-479-elites-1-million-world-record-bonus-korir-tesfay/"
+   ]
+  },
+  {
+   "slug": "pnog",
+   "title": "German Bundestag passes PNOG in final third reading",
+   "marketAddress": "0x2b7c2f3fc81678be6b7bae7ac24cf5f99b6e0326",
+   "submissionId": "db543d9a-04f0-4d2d-a140-b9853d17e4d1",
+   "submittedAt": "2026-11-25T21:01:39.832473+00:00",
+   "idempotencyKey": "oortkuiper-phase10-pnog-20261125-v1",
+   "payloadHash": "694ba74b690a471bbee4618999ae9e4ab51c4341bab04600a1e30aeeb740593b",
+   "status": "queued",
+   "verdict": null,
+   "outcome": null,
+   "question": "Will the German Bundestag pass the Pflegeneuordnungsgesetz (PNOG, BT-Drs. 21/8869) in its final third-reading vote by Dec 11, 2026, per bundestag.de?",
+   "yesOdds": 0.51611,
+   "closesAt": "2026-12-11T06:00:00.000Z",
+   "evidenceCutoffAt": "2026-12-10T06:00:00.000Z",
+   "potRemainingUsd": 16.62,
+   "note": "Per bundestag.de, the Bundestag Health Committee (Gesundheitsausschuss) held a public hearing on the Pflegeneuordnungsgesetz (PNOG, BT-Drs. 21/8869) on November 25, 2026, from 15:00 to 17:15 - 16 days before the December 11, 2026 market deadline. The federal cabinet adopted the draft on September 30, 2026, and this hearing marks the committee stage preceding the final third-reading vote. Per the bundestag.de report, several professional and social associations at the hearing criticised the government's care reform and warned against overburdening people needing care and their relatives, while noting some sensible provisions.",
+   "links": [
+    "https://www.bundestag.de/ausschuesse/gesundheit/anhoerungen/1232420-1232420"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,14 @@
+{
+  "success": true,
+  "provider": "gemini-byok",
+  "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+  "model": "models/gemini-3.8-flash",
+  "triedModels": [
+    "models/gemini-3.8-flash"
+  ],
+  "replyPreview": "OK",
+  "durationMs": 2581,
+  "testedAt": "26/11/2026 06:37:27 JST",
+  "keyCleared": true,
+  "note": "One minimal live call via AegisRuntime.callRouter (the browser BYOK branch). Key was used only in this process and never written to any file."
+}

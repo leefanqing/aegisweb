@@ -1,0 +1,29 @@
+# AegisWeb deploy pack — public HTTPS + CORS (M2)
+#
+# Two static sites. Replace the placeholder hosts with your real domains,
+# then point both at this directory tree:
+#   veripulse.example.com  -> site-a-veripulse/
+#   alpharadar.example.com -> site-b-alpharadar/
+#
+# Caddy terminates TLS automatically (ACME) and adds the CORS headers the
+# MVP spec requires on public agent artifacts (§3.3): any browser on one
+# origin must be able to fetch the other's agent-manifest.json, network
+# definition and links.json.
+
+veripulse.example.com {
+	root * ./site-a-veripulse
+	file_server
+	header /agent-manifest.json Access-Control-Allow-Origin "*"
+	header /*.network.json Access-Control-Allow-Origin "*"
+	header /links.json Access-Control-Allow-Origin "*"
+	header /data/*.json Access-Control-Allow-Origin "*"
+}
+
+alpharadar.example.com {
+	root * ./site-b-alpharadar
+	file_server
+	header /agent-manifest.json Access-Control-Allow-Origin "*"
+	header /*.network.json Access-Control-Allow-Origin "*"
+	header /links.json Access-Control-Allow-Origin "*"
+	header /data/*.json Access-Control-Allow-Origin "*"
+}
